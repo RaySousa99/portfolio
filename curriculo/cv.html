@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Currículo — Ray Sousa</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter',sans-serif;color:#1A1D23;font-size:9.3pt;line-height:1.42}
+.page{width:210mm;height:296mm;overflow:hidden;padding:11mm 15mm 0;position:relative}
+.top{display:flex;gap:18px;align-items:center;padding-bottom:12px;border-bottom:2px solid #1A1D23}
+.top img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2.5px solid #1F9D63}
+.top-tx{flex:1}
+.handle{font-family:'DejaVu Sans Mono',monospace;font-size:8.5pt;color:#1F7A4F}
+h1{margin:1px 0 2px;font-family:'Inter Display','Inter',sans-serif;font-weight:700;font-size:25pt;line-height:1.05;letter-spacing:-.01em}
+.role{font-size:11.5pt;font-weight:500;color:#3B414B}
+.contacts{display:grid;grid-template-columns:auto auto;gap:3px 18px;font-size:8.8pt;color:#3B414B;text-align:left}
+.contacts b{color:#1A1D23;font-weight:600}
+h2{font-family:'Inter Display','Inter',sans-serif;font-size:10.5pt;font-weight:700;margin:9px 0 4px;color:#1A1D23;display:flex;align-items:center;gap:8px}
+h2::after{content:'';flex:1;height:1px;background:#D5D9DF}
+p{margin:0}
+.summary{color:#2B3038}
+.proj{margin-bottom:5px;break-inside:avoid}
+.proj-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.proj-h strong{font-size:10.5pt}
+.proj-h span{font-size:8.3pt;color:#1F7A4F;font-weight:600;white-space:nowrap}
+.proj .what{color:#4A515C;margin:1px 0 3px}
+ul{margin:0;padding-left:14px}
+li{margin:1px 0;color:#2B3038}
+li::marker{color:#1F9D63}
+.stack{font-family:'DejaVu Sans Mono',monospace;font-size:7.8pt;color:#2457A6;margin-top:3px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 22px}
+.skills div{display:flex;gap:8px}
+.skills b{width:92px;flex:none;font-weight:600}
+.skills span{color:#2B3038}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:22px}
+.foot{position:absolute;bottom:6mm;left:15mm;right:15mm;font-size:7.8pt;color:#7A818C;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="top">
+  <img src="../img/ray.webp" alt="">
+  <div class="top-tx">
+   <div class="handle">ray.sousa</div>
+   <h1>Ray Sousa</h1>
+   <div class="role">Desenvolvedor Web &amp; Mobile</div>
+  </div>
+  <div class="contacts">
+   <b>E-mail</b><span>raysousaml@gmail.com</span>
+   <b>WhatsApp</b><span>(19) 99999-3744</span>
+   <b>GitHub</b><span>github.com/RaySousa99</span>
+   <b>Local</b><span>Brasil</span>
+  </div>
+ </div>
+
+ <h2>Resumo</h2>
+ <p class="summary">Desenvolvedor autodidata que aprende construindo projetos reais, do protótipo à publicação. Coloquei no ar um jogo online multiplataforma com pagamentos reais e desenvolvi sites e sistemas de gestão com banco na nuvem, modo offline e versões para web, Android e Windows. Busco oportunidades como desenvolvedor web e projetos freelance, aprofundando em back-end.</p>
+
+ <h2>Projetos</h2>
+ <div class="proj">
+  <div class="proj-h"><strong>Chronicles of Eldoria</strong><span>No ar · chronicles-of-eldoria.netlify.app</span></div>
+  <p class="what">RPG de ação 2D online para Android e PC, desenvolvido do zero.</p>
+  <ul>
+   <li>Multiplayer em tempo real com servidor Node.js e WebSocket; a mesma conta joga no celular e no PC.</li>
+   <li>Contas e login com Google no Supabase (PostgreSQL); pagamentos reais via Mercado Pago e Pix com webhook.</li>
+   <li>Passe de Batalha, arena PvP, eventos ao vivo e painel administrativo com editor de mapas.</li>
+  </ul>
+  <div class="stack">JavaScript · Canvas 2D · Node.js · WebSocket · Supabase · Go · Mercado Pago · Android · Windows</div>
+ </div>
+ <div class="proj">
+  <div class="proj-h"><strong>Gestão de Segurança</strong><span>Sistema web e mobile</span></div>
+  <p class="what">Gestão operacional para empresas de segurança privada.</p>
+  <ul>
+   <li>Funcionários, postos, escalas com detecção de conflitos, jornadas, férias e documentos (CNV, ASO, reciclagem) com alertas de vencimento.</li>
+   <li>Offline-first com sincronização automática no Supabase; multiempresa com Row Level Security; PWA, APK e EXE.</li>
+  </ul>
+  <div class="stack">React · Vite · Supabase (PostgreSQL) · PWA · Go · Java/Android</div>
+ </div>
+ <div class="proj">
+  <div class="proj-h"><strong>Doce Encanto</strong><span>Site responsivo</span></div>
+  <p class="what">Site de encomendas para confeitaria artesanal.</p>
+  <ul>
+   <li>Cardápio com filtros por categoria, novidades da semana e favoritos.</li>
+   <li>Formulário de bolo personalizado e botões de encomenda que abrem o WhatsApp com a mensagem pronta; layout mobile-first.</li>
+  </ul>
+  <div class="stack">HTML5 · CSS3 · JavaScript · WhatsApp · Responsivo</div>
+ </div>
+ <div class="proj">
+  <div class="proj-h"><strong>AgroGestor</strong><span>App Android nativo</span></div>
+  <p class="what">Gestão da frota agrícola: máquinas, implementos e operações da fazenda.</p>
+  <ul>
+   <li>Painel de indicadores, busca e filtros; implementos associados a tratores com regras de integridade e banco local com migrações.</li>
+  </ul>
+  <div class="stack">Kotlin · Jetpack Compose · Material 3 · MVVM · Room/SQLite · Coroutines + Flow</div>
+ </div>
+ <div class="proj">
+  <div class="proj-h"><strong>Agenda de Barbearia</strong><span>Protótipo funcional</span></div>
+  <p class="what">Agendamento online para barbearias, com painel do dono e página do cliente.</p>
+  <ul>
+   <li>Agendamento pelo celular, lembretes no WhatsApp 1 dia e 1 hora antes, lista de espera e clube de assinatura com cobranças.</li>
+  </ul>
+  <div class="stack">HTML · CSS · JavaScript</div>
+ </div>
+
+ <h2>Habilidades</h2>
+ <div class="skills">
+  <div><b>Front-end</b><span>HTML, CSS, JavaScript, React, Vite, PWA</span></div>
+  <div><b>Back-end</b><span>Node.js, Supabase, PostgreSQL, WebSocket, Go</span></div>
+  <div><b>Mobile</b><span>Android, Kotlin, Jetpack Compose, Room</span></div>
+  <div><b>Ferramentas</b><span>Git, GitHub, Netlify, Mercado Pago, VS Code</span></div>
+  <div><b>Aprendendo</b><span>Next.js, Tailwind, APIs REST</span></div>
+  <div><b>Jogos</b><span>Canvas 2D, Godot</span></div>
+ </div>
+
+ <div class="two">
+  <div>
+   <h2>Formação e aprendizado</h2>
+   <p>Autodidata em desenvolvimento de software: estudo contínuo com cursos, documentação oficial e ferramentas de IA, sempre na prática com projetos reais.</p>
+  </div>
+  <div>
+   <h2>Disponibilidade</h2>
+   <p>Vagas de desenvolvedor web (remoto ou presencial) e projetos freelance: sites, sistemas e apps para empresas e pequenos negócios.</p>
+  </div>
+ </div>
+
+ <div class="foot"><span>Ray Sousa · Desenvolvedor Web &amp; Mobile</span><span>Projetos e código: github.com/RaySousa99</span></div>
+</div>
+</body>
+</html>

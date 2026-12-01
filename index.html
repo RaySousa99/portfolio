@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ray Sousa — Portfólio</title>
+<meta name="description" content="Ray Sousa, desenvolvedor Web & Mobile. Crio sites, sistemas, apps e jogos do zero até a publicação. Disponível para freelas e vagas.">
+<meta name="theme-color" content="#0F1115">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Ray Sousa — Desenvolvedor Web & Mobile">
+<meta property="og:description" content="Sites, sistemas, apps e jogos do zero até a publicação. Veja meus projetos.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ray Sousa — Desenvolvedor Web & Mobile">
+<meta name="twitter:description" content="Sites, sistemas, apps e jogos do zero até a publicação. Veja meus projetos.">
+<meta name="twitter:image" content="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header id="top">
+ <div class="wrap nav">
+  <a class="logo" href="#inicio">ray<b>.</b>sousa</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="links">
+   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav class="links" id="links">
+   <a href="#projetos">Projetos</a>
+   <a href="#habilidades">Habilidades</a>
+   <a href="#processo">Como trabalho</a>
+   <a href="#sobre">Sobre</a>
+   <a href="#contato">Contato</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+ <canvas id="rain" aria-hidden="true"></canvas>
+ <div class="wrap hero-in">
+  <div class="hero-txt">
+   <span class="badge"><span class="dot"></span>Disponível para freelas e vagas</span>
+   <h1>Ray Sousa</h1>
+   <p class="role">Desenvolvedor Web &amp; Mobile.<br>Eu crio <span class="typed" id="typed">sites</span><span class="caret" aria-hidden="true"></span></p>
+   <p class="lead">Do front-end ao banco de dados: já coloquei no ar um jogo com pagamentos reais, sistemas de gestão para empresas e apps Android.</p>
+   <div class="btns">
+    <a class="btn pri" href="#projetos">Ver projetos</a>
+    <a class="btn" href="#contato">Fale comigo</a>
+    <a class="btn" href="curriculo-ray-sousa.pdf" target="_blank" rel="noopener">Currículo</a>
+   </div>
+  </div>
+  <div class="term">
+   <div class="term-top"><i></i><i></i><i></i><span>ray.js</span></div>
+<pre><span class="c">// quem sou eu</span>
+<span class="k">const</span> ray = {
+  local: <span class="s">"Brasil"</span>,
+  foco: <span class="s">"Web · Mobile · Jogos"</span>,
+  stack: [<span class="s">"JavaScript"</span>, <span class="s">"React"</span>, <span class="s">"Node"</span>],
+  banco: <span class="s">"Supabase"</span>,
+  disponivel: <span class="b">true</span>
+};</pre>
+  </div>
+ </div>
+</div>
+
+<section id="projetos">
+ <div class="wrap">
+  <div class="head reveal"><p class="eyebrow">// projetos</p><h2>O que eu já construí</h2></div>
+  <div id="homeProjects"></div>
+  <div class="all"><a class="btn" href="projetos.html">Ver todos os projetos (<span id="allCount">4</span>)<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+ </div>
+</section>
+
+<section id="habilidades">
+ <div class="wrap">
+  <div class="head reveal"><p class="eyebrow">// habilidades</p><h2>Com o que eu trabalho</h2></div>
+  <div class="skills">
+   <div class="skill reveal"><h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>Front-end</h3><div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">React</span><span class="pill">Vite</span><span class="pill">PWA</span><span class="pill learn">Next.js</span><span class="pill learn">Tailwind</span></div></div>
+   <div class="skill reveal"><h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Back-end</h3><div class="pills"><span class="pill">Node.js</span><span class="pill">Supabase</span><span class="pill">PostgreSQL</span><span class="pill">WebSocket</span><span class="pill">Go</span><span class="pill learn">APIs REST</span></div></div>
+   <div class="skill reveal"><h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Mobile &amp; Jogos</h3><div class="pills"><span class="pill">Android</span><span class="pill">Kotlin</span><span class="pill">Jetpack Compose</span><span class="pill">Canvas 2D</span><span class="pill learn">Godot</span></div></div>
+   <div class="skill reveal"><h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>Ferramentas</h3><div class="pills"><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">Netlify</span><span class="pill">Mercado Pago</span><span class="pill">VS Code</span></div></div>
+  </div>
+  <p class="note">Contorno tracejado = estou aprendendo agora.</p>
+ </div>
+</section>
+
+<section id="processo">
+ <div class="wrap">
+  <div class="head reveal"><p class="eyebrow">// como trabalho</p><h2>Da ideia ao projeto no ar</h2></div>
+  <div class="steps">
+   <div class="step reveal"><b>passo 1</b><h3>Conversa</h3><p>Entendo o seu negócio e o que o sistema precisa resolver.</p></div>
+   <div class="step reveal"><b>passo 2</b><h3>Protótipo</h3><p>Mostro como vai ficar antes de programar, e ajustamos juntos.</p></div>
+   <div class="step reveal"><b>passo 3</b><h3>Desenvolvimento</h3><p>Construo em etapas, mostrando cada parte funcionando.</p></div>
+   <div class="step reveal"><b>passo 4</b><h3>Publicação</h3><p>Coloco no ar e acompanho os primeiros dias de uso.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap about">
+  <img class="avatar reveal" src="img/ray.webp" alt="Foto de Ray Sousa" loading="lazy" width="240" height="240">
+  <div class="about-body">
+   <div class="head reveal"><p class="eyebrow">// sobre</p><h2>Quem sou eu</h2></div>
+   <div class="about-txt reveal">
+    <p>Sou José Rai Sousa Leite, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade: tirar uma ideia do papel, fazer funcionar e colocar no ar para pessoas usarem.</p>
+    <p style="color:var(--mute)">Estudo por conta própria, com cursos, documentação e ferramentas de IA, sempre colocando em prática. Gosto de resolver problemas reais de pequenos negócios e de criar jogos. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.</p>
+    <div class="btns"><a class="btn" href="curriculo-ray-sousa.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:8px"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>Baixar currículo (PDF)</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contato">
+ <div class="wrap">
+  <div class="contact reveal">
+   <div class="contact-l">
+    <h2>Vamos trabalhar juntos?</h2>
+    <p class="desc" style="font-size:17px">Precisa de um site, sistema ou app? Me chama que eu respondo rápido.</p>
+   </div>
+   <div class="contact-r">
+    <div class="ct">
+     <span class="ct-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+     <span class="ct-tx"><small>E-mail</small><strong id="mailTxt">raysousaml@gmail.com</strong></span>
+     <button class="ct-btn" id="copy" aria-label="Copiar e-mail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span id="copyLbl">Copiar</span></button>
+    </div>
+    <a class="ct" href="https://wa.me/5519999993744" target="_blank" rel="noopener">
+     <span class="ct-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
+     <span class="ct-tx"><small>WhatsApp</small><strong>(19) 99999-3744</strong></span>
+     <span class="ct-go">Conversar →</span>
+    </a>
+    <a class="ct" href="https://github.com/RaySousa99" target="_blank" rel="noopener">
+     <span class="ct-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+     <span class="ct-tx"><small>GitHub</small><strong>RaySousa99</strong></span>
+     <span class="ct-go">Ver perfil →</span>
+    </a>
+    <p class="copied" id="copied" aria-live="polite"></p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+ <img id="lbImg" alt="">
+ <button class="x" id="lbX" aria-label="Fechar">×</button>
+ <button class="pv" id="lbP" aria-label="Imagem anterior">‹</button>
+ <button class="nx" id="lbN" aria-label="Próxima imagem">›</button>
+ <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<footer>
+ <div class="wrap foot"><span>© 2026 Ray Sousa</span><span class="mono">feito com código, café e paciência</span></div>
+</footer>
+
+<script src="js/projetos.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

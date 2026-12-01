@@ -1,0 +1,75 @@
+// Lista única de projetos: a página inicial, a página "Todos os projetos" e o currículo saem daqui.
+// Para adicionar um projeto novo, copie um bloco e preencha.
+// status: "no-ar" | "prototipo" | "dev" | "" (sem selo)
+// categorias: "web" | "mobile" | "jogos"
+// destaque: aparece na página inicial (o primeiro com principal: true vira o card grande)
+window.PROJETOS = [
+  {
+    id: 'eldoria',
+    titulo: 'Chronicles of Eldoria',
+    resumo: 'RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.',
+    recursos: [
+      'Multiplayer em tempo real: a mesma conta no celular e no PC, salva na nuvem',
+      '4 classes com evoluções, arena PvP e eventos ao vivo',
+      'Pets, forja, mercado entre jogadores e Passe de Batalha',
+      'Loja com Mercado Pago e Pix'
+    ],
+    status: 'no-ar',
+    categorias: ['jogos', 'mobile', 'web'],
+    stack: ['JavaScript · Canvas 2D', 'Node.js', 'WebSocket', 'Supabase · PostgreSQL', 'Go', 'Mercado Pago', 'Android', 'Windows'],
+    imagens: ['img/eldoria.webp', 'img/eldoria-pc-celular.webp'],
+    alt: 'Capa do Chronicles of Eldoria com telas do jogo',
+    site: 'https://chronicles-of-eldoria.netlify.app/',
+    github: '',
+    destaque: true,
+    principal: true
+  },
+  {
+    id: 'doce-encanto',
+    titulo: 'Doce Encanto',
+    resumo: 'Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.',
+    status: 'dev',
+    categorias: ['web'],
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp', 'Responsivo'],
+    imagens: ['img/doce-encanto.webp', 'img/doce-cardapio.webp', 'img/doce-personalizados.webp', 'img/doce-mobile.webp'],
+    alt: 'Site Doce Encanto no computador e no celular',
+    github: 'https://github.com/RaySousa99/doce-encanto',
+    destaque: true
+  },
+  {
+    id: 'gestao-seguranca',
+    titulo: 'Gestão de Segurança',
+    resumo: 'Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).',
+    status: '',
+    categorias: ['web', 'mobile'],
+    stack: ['React', 'Vite', 'Supabase', 'PWA', 'Go', 'Android'],
+    imagens: ['img/seguranca.webp', 'img/seguranca-escalas.webp', 'img/seguranca-telas.webp'],
+    alt: 'Painel do Gestão de Segurança no notebook e no celular',
+    github: 'https://github.com/RaySousa99/gestao-seguranca',
+    destaque: true
+  },
+  {
+    id: 'agrogestor',
+    titulo: 'AgroGestor',
+    resumo: 'App Android de gestão da frota agrícola: máquinas, implementos acoplados aos tratores e operações da fazenda, com painel de indicadores e banco local que funciona sem internet.',
+    status: 'dev',
+    categorias: ['mobile'],
+    stack: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Room', 'MVVM'],
+    imagens: ['img/agrogestor.webp', 'img/agrogestor-telas.webp'],
+    alt: 'Capa do AgroGestor com telas do app Android',
+    github: 'https://github.com/RaySousa99/agrogestor',
+    destaque: false
+  },
+  {
+    id: 'agenda-barbearia',
+    titulo: 'Agenda de Barbearia',
+    resumo: 'Agendamento pelo celular, lembretes no WhatsApp 1 dia e 1 hora antes, clube de assinatura, lista de espera, folgas e bloqueios.',
+    status: 'prototipo',
+    categorias: ['web'],
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    imagens: ['img/barbearia.webp', 'img/barbearia-agenda.webp', 'img/barbearia-clube.webp'],
+    alt: 'Agenda de Barbearia: painel do dono e tela de agendamento do cliente',
+    github: 'https://github.com/RaySousa99/agenda-barbearia',
+    destaque: true
+  }
+];
