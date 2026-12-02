@@ -76,7 +76,7 @@ window.PROJETOS = [
   {
     id: 'agrogestor',
     titulo: 'AgroGestor',
-    resumo: 'App Android de gestão da frota agrícola: máquinas, implementos acoplados aos tratores e operações da fazenda, com painel de indicadores e banco local que funciona sem internet.',
+    resumo: 'App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.',
     status: 'dev',
     categorias: ['mobile'],
     stack: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Room', 'MVVM'],
