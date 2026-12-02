@@ -25,6 +25,18 @@ window.PROJETOS = [
     principal: true
   },
   {
+    id: 'deliveryhub',
+    titulo: 'DeliveryHub',
+    resumo: 'Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.',
+    status: '',
+    categorias: ['web'],
+    stack: ['Django', 'Django REST', 'PostgreSQL', 'Next.js', 'TypeScript', 'Tailwind'],
+    imagens: ['img/deliveryhub.webp'],
+    alt: 'Capa do DeliveryHub com a arquitetura Next.js, Django e PostgreSQL e as principais funcionalidades',
+    github: 'https://github.com/RaySousa99/deliveryhub',
+    destaque: true
+  },
+  {
     id: 'doce-encanto',
     titulo: 'Doce Encanto',
     resumo: 'Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.',
@@ -47,7 +59,7 @@ window.PROJETOS = [
     imagens: ['img/seguranca.webp', 'img/seguranca-escalas.webp', 'img/seguranca-telas.webp'],
     alt: 'Painel do Gestão de Segurança no notebook e no celular',
     github: 'https://github.com/RaySousa99/gestao-seguranca',
-    destaque: true
+    destaque: false
   },
   {
     id: 'cire',
