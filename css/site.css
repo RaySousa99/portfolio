@@ -106,6 +106,12 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif}
 .skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
 .skill h3{font-size:18px;display:flex;align-items:center;gap:10px}
 .skill svg{color:var(--acc)}
+.skill .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;font-size:13px;transition:border-color .2s,transform .2s;border:1px solid transparent}
+.skill .pill:hover{border-color:var(--line2);transform:translateY(-1px)}
+.skill .pill img{width:16px;height:16px;flex:none}
+.skill .pill img.mono{filter:brightness(0) invert(.92)}
+.skill .pill img.inv{filter:invert(.92)}
+.skill .pill svg{flex:none;color:var(--acc)}
 .skill .pills .pill.learn{background:transparent;border:1px dashed var(--line2);color:var(--dim)}
 .note{font-size:14px;color:var(--dim);margin:16px 0 0}
 
