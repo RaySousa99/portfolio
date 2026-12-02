@@ -12,7 +12,38 @@ const shot = p => {
   const n = p.imagens.length;
   return `<button class="shot-btn" data-gal="${esc(p.imagens.join('|'))}" data-cap="${esc(p.titulo)}" aria-label="Ver imagens de ${esc(p.titulo)}"><img src="${esc(p.imagens[0])}" alt="${esc(p.alt || p.titulo)}" loading="lazy">${n > 1 ? `<span class="count">${n} imagens</span>` : ''}</button>`;
 };
-const pills = p => `<div class="pills">${p.stack.map(t => `<span class="pill">${esc(t)}</span>`).join('')}</div>`;
+// Ícones das tecnologias (mesmos da seção Habilidades)
+const ICO = {
+  'HTML':'html5','HTML5':'html5','CSS':'css3','CSS3':'css3','JavaScript':'javascript','React':'react',
+  'Next.js':'nextjs*','TypeScript':'typescript','Tailwind':'tailwindcss','Vite':'vitejs','Node.js':'nodejs',
+  'Django':'django#','Django REST':'django#','Supabase':'supabase','PostgreSQL':'postgresql','Go':'go',
+  'Python':'python','Android':'android','Kotlin':'kotlin','Jetpack Compose':'jetpackcompose','Material 3':'android',
+  'Windows':'windows','shadcn/ui':'shadcn#','Claude API':'claude','Godot':'godot','Git':'git','GitHub':'github#'
+};
+const SVG = d => `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const GEN = {
+  'PWA':'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7m-3-3 3 3 3-3"/>',
+  'WebSocket':'<path d="M7 7h10M7 7l3-3M7 7l3 3M17 17H7M17 17l-3-3M17 17l-3 3"/>',
+  'Canvas 2D':'<path d="M18.4 2.6a2 2 0 0 1 3 3L12 15l-4 1 1-4z"/><path d="M7 21c-2 0-4-1-4-3 0-1.5 1.5-2 2.5-2S8 17 8 18.5 7.5 21 7 21z"/>',
+  'Mercado Pago':'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+  'WhatsApp':'<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2-5.4A8.4 8.4 0 1 1 21 11.5z"/>',
+  'Responsivo':'<rect x="2" y="4" width="14" height="10" rx="1.5"/><rect x="17" y="8" width="5" height="12" rx="1"/><path d="M6 18h6"/>',
+  'SpeechRecognition':'<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/>',
+  'pyttsx3':'<path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>',
+  'Gemini API':'<path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/>',
+  'Room':'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  'MVVM':'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M6.5 10l3.5 4M17.5 10 14 14"/>',
+  'Framer Motion':'<path d="M5 3h14v6H12zM5 9h7l7 6H5zM5 15h7v6z"/>'
+};
+const icone = t => {
+  const f = ICO[t];
+  if (f) {
+    const cls = f.endsWith('*') ? ' class="inv"' : f.endsWith('#') ? ' class="mono"' : '';
+    return `<img src="img/icons/${f.replace(/[*#]$/, '')}.svg" alt=""${cls} width="16" height="16" loading="lazy">`;
+  }
+  return GEN[t] ? SVG(GEN[t]) : '';
+};
+const pills = p => `<div class="pills">${p.stack.flatMap(t => t.split(' · ')).map(t => `<span class="pill">${icone(t)}${esc(t)}</span>`).join('')}</div>`;
 const links = p => {
   let h = '';
   if (p.site) h += `<a class="gh go" href="${esc(p.site)}" target="_blank" rel="noopener">Ver site →</a>`;
