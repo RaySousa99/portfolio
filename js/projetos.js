@@ -87,6 +87,18 @@ window.PROJETOS = [
     destaque: false
   },
   {
+    id: 'barberflow',
+    titulo: 'BarberFlow',
+    resumo: 'Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.',
+    status: 'prototipo',
+    categorias: ['web'],
+    stack: ['Next.js', 'TypeScript', 'Tailwind', 'shadcn/ui', 'Framer Motion'],
+    imagens: ['img/bf/capa.webp', 'img/bf/03-admin-dashboard.webp', 'img/bf/10-cliente-agendamento.webp', 'img/bf/04-admin-agendamentos.webp', 'img/bf/09-cliente-painel.webp', 'img/bf/08-admin-configuracoes.webp', 'img/bf/12-celular-inicio.webp'],
+    alt: 'Capa do BarberFlow com o dashboard do dono, a tela de agendamento e a versão no celular',
+    github: 'https://github.com/RaySousa99/barberflow',
+    destaque: false
+  },
+  {
     id: 'agenda-barbearia',
     titulo: 'Agenda de Barbearia',
     resumo: 'Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo".',
