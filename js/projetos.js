@@ -56,7 +56,7 @@ window.PROJETOS = [
     status: 'no-ar',
     categorias: ['web', 'mobile'],
     stack: ['React', 'Vite', 'Supabase', 'PWA', 'Go', 'Android'],
-    imagens: ['img/seguranca.webp', 'img/seguranca-escalas.webp', 'img/seguranca-telas.webp', 'img/gs/01-painel-principal.webp', 'img/gs/04-escalas-calendario.webp', 'img/gs/03-ficha-do-funcionario.webp', 'img/gs/08-controle-de-cnv.webp', 'img/gs/09-relatorios.webp', 'img/gs/10-painel-tema-escuro.webp'],
+    imagens: ['img/seguranca.webp', 'img/seguranca-escalas.webp', 'img/seguranca-telas.webp', 'img/gs/01-painel-principal.webp', 'img/gs/02-funcionarios.webp', 'img/gs/03-ficha-do-funcionario.webp', 'img/gs/04-escalas-calendario.webp', 'img/gs/05-posto-e-uniformes.webp', 'img/gs/06-horas-trabalhadas.webp', 'img/gs/07-controle-de-ferias.webp', 'img/gs/08-controle-de-cnv.webp', 'img/gs/09-relatorios.webp', 'img/gs/10-painel-tema-escuro.webp', 'img/gs/11-celular-painel.webp', 'img/gs/12-celular-escalas.webp'],
     alt: 'Painel do Gestão de Segurança no notebook e no celular',
     site: 'https://raysousa99.github.io/gestao-seguranca/',
     github: 'https://github.com/RaySousa99/gestao-seguranca',
