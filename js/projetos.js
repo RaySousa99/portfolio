@@ -76,12 +76,13 @@ window.PROJETOS = [
   {
     id: 'agenda-barbearia',
     titulo: 'Agenda de Barbearia',
-    resumo: 'Agendamento pelo celular, lembretes no WhatsApp 1 dia e 1 hora antes, clube de assinatura, lista de espera, folgas e bloqueios.',
-    status: 'prototipo',
+    resumo: 'Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo".',
+    status: 'no-ar',
     categorias: ['web'],
     stack: ['HTML', 'CSS', 'JavaScript'],
     imagens: ['img/barbearia.webp', 'img/barbearia-agenda.webp', 'img/barbearia-clube.webp'],
     alt: 'Agenda de Barbearia: painel do dono e tela de agendamento do cliente',
+    site: 'https://raysousa99.github.io/agenda-barbearia/',
     github: 'https://github.com/RaySousa99/agenda-barbearia',
     destaque: true
   }
