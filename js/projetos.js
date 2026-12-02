@@ -1,7 +1,7 @@
 // Lista única de projetos: a página inicial, a página "Todos os projetos" e o currículo saem daqui.
 // Para adicionar um projeto novo, copie um bloco e preencha.
 // status: "no-ar" | "prototipo" | "dev" | "" (sem selo)
-// categorias: "web" | "mobile" | "jogos"
+// categorias: "web" | "mobile" | "jogos" | "ia"
 // destaque: aparece na página inicial (o primeiro com principal: true vira o card grande)
 window.PROJETOS = [
   {
@@ -47,6 +47,18 @@ window.PROJETOS = [
     alt: 'Painel do Gestão de Segurança no notebook e no celular',
     github: 'https://github.com/RaySousa99/gestao-seguranca',
     destaque: true
+  },
+  {
+    id: 'cire',
+    titulo: 'Cire',
+    resumo: 'Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.',
+    status: 'dev',
+    categorias: ['ia'],
+    stack: ['Python', 'SpeechRecognition', 'pyttsx3', 'Gemini API', 'Claude API'],
+    imagens: ['img/cire.webp'],
+    alt: 'Capa da Cire: assistente virtual com voz e IA, com um terminal mostrando uma conversa',
+    github: 'https://github.com/RaySousa99/ia_assistent',
+    destaque: false
   },
   {
     id: 'agrogestor',
