@@ -28,11 +28,12 @@ window.PROJETOS = [
     id: 'doce-encanto',
     titulo: 'Doce Encanto',
     resumo: 'Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.',
-    status: '',
+    status: 'no-ar',
     categorias: ['web'],
     stack: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp', 'Responsivo'],
     imagens: ['img/doce-encanto.webp', 'img/doce-cardapio.webp', 'img/doce-personalizados.webp', 'img/doce-mobile.webp'],
     alt: 'Site Doce Encanto no computador e no celular',
+    site: 'https://raysousa99.github.io/doce-encanto/',
     github: 'https://github.com/RaySousa99/doce-encanto',
     destaque: true
   },
