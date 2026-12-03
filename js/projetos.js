@@ -63,6 +63,18 @@ window.PROJETOS = [
     destaque: false
   },
   {
+    id: 'nexus',
+    titulo: 'N.E.X.U.S.',
+    resumo: 'Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.',
+    status: 'dev',
+    categorias: ['ia', 'mobile'],
+    stack: ['Python', 'FastAPI', 'Ollama', 'Claude API', 'Tauri', 'Three.js', 'Kotlin'],
+    imagens: ['img/nexus.webp'],
+    alt: 'Capa do N.E.X.U.S.: esfera de favos hexagonais com brilho laranja ao lado do nome do projeto',
+    github: 'https://github.com/RaySousa99/NEXUS-showcase',
+    destaque: true
+  },
+  {
     id: 'cire',
     titulo: 'Cire',
     resumo: 'Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.',

@@ -18,7 +18,7 @@ const ICO = {
   'Next.js':'nextjs*','TypeScript':'typescript','Tailwind':'tailwindcss','Vite':'vitejs','Node.js':'nodejs',
   'Django':'django#','Django REST':'django#','Supabase':'supabase','PostgreSQL':'postgresql','Go':'go',
   'Python':'python','Android':'android','Kotlin':'kotlin','Jetpack Compose':'jetpackcompose','Material 3':'android',
-  'Windows':'windows','shadcn/ui':'shadcn#','Claude API':'claude','Godot':'godot','Git':'git','GitHub':'github#'
+  'Windows':'windows','shadcn/ui':'shadcn#','Claude API':'claude','FastAPI':'fastapi','Ollama':'ollama#','Tauri':'tauri','Three.js':'threejs#','Godot':'godot','Git':'git','GitHub':'github#'
 };
 const SVG = d => `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const GEN = {
