@@ -37,6 +37,15 @@ curriculo-ray-sousa.pdf currículo em PDF
 2. Copie um bloco em `js/projetos.js` e preencha título, resumo, status, categorias, tecnologias, imagens e links.
 3. Use `destaque: true` para ele aparecer também na página inicial.
 
+## Pronto para buscadores e agentes de IA
+
+- `robots.txt` com Content-Signal (`search=yes, ai-input=yes, ai-train=no`) e o endereço do sitemap
+- `sitemap.xml`, `llms.txt` e `index.md` (versão em Markdown da página inicial)
+- Dados estruturados JSON-LD (Person, ProfessionalService, WebSite, ProfilePage e lista de projetos)
+- `.htaccess` (Hostinger): entrega o Markdown para quem pede `Accept: text/markdown` e envia o cabeçalho `Link`
+
+Depois de mudar projetos ou contatos, rode `node scripts/agentes.mjs` para atualizar esses arquivos.
+
 ## Rodar localmente
 
 Abra o `index.html` no navegador, ou sirva a pasta:

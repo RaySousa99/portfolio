@@ -1,0 +1,8 @@
+# Ray Sousa — Portfólio (https://raysousa.com.br)
+# Content-Signal: search = aparecer em buscadores; ai-input = agentes de IA podem ler para responder perguntas;
+# ai-train = não autorizo usar o conteúdo para treinar modelos de IA.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://raysousa.com.br/sitemap.xml

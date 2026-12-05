@@ -1,0 +1,28 @@
+# Configuração do servidor (Hostinger / Apache / LiteSpeed). O GitHub Pages ignora este arquivo.
+Options -MultiViews
+DirectoryIndex index.html
+
+AddType text/markdown .md
+AddType text/plain .txt
+AddType application/json .json
+AddCharset utf-8 .md .txt .json .xml
+
+RewriteEngine On
+
+# Força HTTPS
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Agentes que pedem Markdown (Accept: text/markdown) recebem a versão em texto da página inicial
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(index\.html)?$ index.md [L]
+
+# Página inicial anuncia o llms.txt e a versão em Markdown (RFC 8288)
+SetEnvIf Request_URI "^/(index\.(html|md))?$" PAGINA_INICIAL
+<IfModule mod_headers.c>
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=PAGINA_INICIAL
+  Header always append Vary Accept env=PAGINA_INICIAL
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

@@ -1,0 +1,31 @@
+# Ray Sousa — Portfólio
+
+> Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Disponível para projetos freelance e vagas de desenvolvedor web.
+
+José Rai Sousa Leite (Ray Sousa), Desenvolvedor Web & Full Stack. Autodidata, trabalha com React, Next.js, TypeScript, Node.js, Django, Go, PostgreSQL, Kotlin e Jetpack Compose.
+
+## Páginas
+
+- [Página inicial](https://raysousa.com.br/): projetos em destaque, habilidades, como trabalho, sobre e contato
+- [Página inicial em Markdown](https://raysousa.com.br/index.md): versão em texto para agentes
+- [Todos os projetos](https://raysousa.com.br/projetos.html): lista completa com filtros
+- [Currículo (PDF)](https://raysousa.com.br/curriculo-ray-sousa.pdf)
+- [Termos e privacidade](https://raysousa.com.br/privacidade.html)
+
+## Projetos
+
+- [Chronicles of Eldoria](https://chronicles-of-eldoria.netlify.app/) (No ar): RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.
+- [DeliveryHub](https://github.com/RaySousa99/deliveryhub): Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.
+- [Doce Encanto](https://raysousa99.github.io/doce-encanto/) (No ar): Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta. Código: https://github.com/RaySousa99/doce-encanto
+- [Gestão de Segurança](https://raysousa99.github.io/gestao-seguranca/) (No ar): Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS). Código: https://github.com/RaySousa99/gestao-seguranca
+- [N.E.X.U.S.](https://github.com/RaySousa99/NEXUS-showcase) (Em desenvolvimento): Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.
+- [Cire](https://github.com/RaySousa99/ia_assistent) (Em desenvolvimento): Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.
+- [AgroGestor](https://github.com/RaySousa99/agrogestor) (Em desenvolvimento): App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.
+- [BarberFlow](https://github.com/RaySousa99/barberflow) (Protótipo): Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.
+- [Agenda de Barbearia](https://raysousa99.github.io/agenda-barbearia/) (No ar): Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo". Código: https://github.com/RaySousa99/agenda-barbearia
+
+## Contato
+
+- E-mail: contato@raysousa.com.br
+- WhatsApp: https://wa.me/5519999993744
+- GitHub: https://github.com/RaySousa99

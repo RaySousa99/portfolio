@@ -1,0 +1,105 @@
+# Ray Sousa — Desenvolvedor Web & Full Stack
+
+Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Disponível para projetos freelance e vagas de desenvolvedor web.
+
+## Projetos
+
+### Chronicles of Eldoria — No ar
+
+RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.
+
+- Multiplayer em tempo real: a mesma conta no celular e no PC, salva na nuvem
+- 4 classes com evoluções, arena PvP e eventos ao vivo
+- Pets, forja, mercado entre jogadores e Passe de Batalha
+- Loja com Mercado Pago e Pix
+
+Tecnologias: JavaScript, Canvas 2D, Node.js, WebSocket, Supabase, PostgreSQL, Go, Mercado Pago, Android, Windows
+
+- Site: https://chronicles-of-eldoria.netlify.app/
+
+### DeliveryHub
+
+Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.
+
+Tecnologias: Django, Django REST, PostgreSQL, Next.js, TypeScript, Tailwind
+
+- Código: https://github.com/RaySousa99/deliveryhub
+
+### Doce Encanto — No ar
+
+Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.
+
+Tecnologias: HTML5, CSS3, JavaScript, WhatsApp, Responsivo
+
+- Site: https://raysousa99.github.io/doce-encanto/
+- Código: https://github.com/RaySousa99/doce-encanto
+
+### Gestão de Segurança — No ar
+
+Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).
+
+Tecnologias: React, Vite, Supabase, PWA, Go, Android
+
+- Site: https://raysousa99.github.io/gestao-seguranca/
+- Código: https://github.com/RaySousa99/gestao-seguranca
+
+### N.E.X.U.S. — Em desenvolvimento
+
+Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.
+
+Tecnologias: Python, FastAPI, Ollama, Claude API, Tauri, Three.js, Kotlin
+
+- Código: https://github.com/RaySousa99/NEXUS-showcase
+
+### Cire — Em desenvolvimento
+
+Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.
+
+Tecnologias: Python, SpeechRecognition, pyttsx3, Gemini API, Claude API
+
+- Código: https://github.com/RaySousa99/ia_assistent
+
+### AgroGestor — Em desenvolvimento
+
+App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.
+
+Tecnologias: Kotlin, Jetpack Compose, Material 3, Room, MVVM
+
+- Código: https://github.com/RaySousa99/agrogestor
+
+### BarberFlow — Protótipo
+
+Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.
+
+Tecnologias: Next.js, TypeScript, Tailwind, shadcn/ui, Framer Motion
+
+- Código: https://github.com/RaySousa99/barberflow
+
+### Agenda de Barbearia — No ar
+
+Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo".
+
+Tecnologias: HTML, CSS, JavaScript
+
+- Site: https://raysousa99.github.io/agenda-barbearia/
+- Código: https://github.com/RaySousa99/agenda-barbearia
+
+## Habilidades
+
+- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, Vite, PWA
+- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Go, Python, APIs REST
+- Mobile e jogos: Android, Kotlin, Jetpack Compose, Canvas 2D, Godot (aprendendo)
+- Ferramentas: Git, GitHub, Netlify, Mercado Pago, VS Code
+
+## Sobre
+
+Sou José Rai Sousa Leite, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.
+
+Currículo: https://raysousa.com.br/curriculo-ray-sousa.pdf
+
+## Contato
+
+- E-mail: contato@raysousa.com.br
+- WhatsApp: https://wa.me/5519999993744
+- Site: https://raysousa.com.br/
+- GitHub: https://github.com/RaySousa99
