@@ -10,3 +10,18 @@
 .back:hover{color:var(--acc)}
 .sobre-top{display:flex;align-items:center;gap:20px;margin:22px 0 10px}.sobre-top img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--acc)}.sobre-top div{display:flex;flex-direction:column;gap:4px}.sobre-top span{color:var(--dim);font-size:14px}
 .contact-r{max-width:520px}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--dim);margin-bottom:18px}
+.crumbs a{color:var(--soft)!important;text-decoration:none}.crumbs a:hover{color:var(--acc)!important}
+.proj-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px}.proj-head h1{margin:0}
+.proj-lead{font-size:18px;color:var(--soft)!important;margin:14px 0 22px}
+.legal .btn{text-decoration:none;color:var(--ink)}.legal .btn-p{background:var(--acc);color:#0F1115;border-color:var(--acc)}
+.legal .btns{display:flex;flex-wrap:wrap;gap:12px}
+.proj-capa{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;overflow:hidden}.proj-capa img{display:block;width:100%;height:auto}
+.proj-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.proj-gal a{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card2)}
+.proj-gal img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform .3s}.proj-gal a:hover img{transform:scale(1.03)}
+.proj-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:40px}
+.proj-cta div{display:flex;flex-direction:column;gap:4px}.proj-cta span{color:var(--dim);font-size:14px}
+.proj-outros{display:flex;flex-wrap:wrap;gap:10px}
+.proj-outros a{text-decoration:none;color:var(--soft)!important;background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px}.proj-outros a:hover{border-color:var(--acc);color:var(--acc)!important}
+.serv{display:grid;gap:16px;margin-top:10px}.serv article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 22px 10px}.serv h2{margin-top:18px}.serv .ex{font-size:14px}

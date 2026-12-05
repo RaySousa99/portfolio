@@ -8,6 +8,7 @@ José Rai Sousa Leite (Ray Sousa), Desenvolvedor Web & Full Stack. Autodidata, t
 
 - [Página inicial](https://raysousa.com.br/): projetos em destaque, habilidades, como trabalho, sobre e contato
 - [Página inicial em Markdown](https://raysousa.com.br/index.md): versão em texto para agentes
+- [Serviços](https://raysousa.com.br/servicos.html): criação de sites, sistemas web e apps Android
 - [Todos os projetos](https://raysousa.com.br/projetos.html): lista completa com filtros
 - [Sobre](https://raysousa.com.br/sobre.html): quem é Ray Sousa
 - [Contato](https://raysousa.com.br/contato.html): e-mail, WhatsApp e GitHub
@@ -16,15 +17,15 @@ José Rai Sousa Leite (Ray Sousa), Desenvolvedor Web & Full Stack. Autodidata, t
 
 ## Projetos
 
-- [Chronicles of Eldoria](https://chronicles-of-eldoria.netlify.app/) (No ar): RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.
-- [DeliveryHub](https://github.com/RaySousa99/deliveryhub): Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.
-- [Doce Encanto](https://raysousa99.github.io/doce-encanto/) (No ar): Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta. Código: https://github.com/RaySousa99/doce-encanto
-- [Gestão de Segurança](https://raysousa99.github.io/gestao-seguranca/) (No ar): Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS). Código: https://github.com/RaySousa99/gestao-seguranca
-- [N.E.X.U.S.](https://github.com/RaySousa99/NEXUS-showcase) (Em desenvolvimento): Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.
-- [Cire](https://github.com/RaySousa99/ia_assistent) (Em desenvolvimento): Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.
-- [AgroGestor](https://github.com/RaySousa99/agrogestor) (Em desenvolvimento): App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.
-- [BarberFlow](https://github.com/RaySousa99/barberflow) (Protótipo): Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.
-- [Agenda de Barbearia](https://raysousa99.github.io/agenda-barbearia/) (No ar): Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo". Código: https://github.com/RaySousa99/agenda-barbearia
+- [Chronicles of Eldoria](https://raysousa.com.br/projetos/eldoria.html) (No ar): RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.
+- [DeliveryHub](https://raysousa.com.br/projetos/deliveryhub.html): Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.
+- [Doce Encanto](https://raysousa.com.br/projetos/doce-encanto.html) (No ar): Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta. Código: https://github.com/RaySousa99/doce-encanto
+- [Gestão de Segurança](https://raysousa.com.br/projetos/gestao-seguranca.html) (No ar): Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS). Código: https://github.com/RaySousa99/gestao-seguranca
+- [N.E.X.U.S.](https://raysousa.com.br/projetos/nexus.html) (Em desenvolvimento): Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.
+- [Cire](https://raysousa.com.br/projetos/cire.html) (Em desenvolvimento): Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.
+- [AgroGestor](https://raysousa.com.br/projetos/agrogestor.html) (Em desenvolvimento): App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.
+- [BarberFlow](https://raysousa.com.br/projetos/barberflow.html) (Protótipo): Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.
+- [Agenda de Barbearia](https://raysousa.com.br/projetos/agenda-barbearia.html) (No ar): Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo". Código: https://github.com/RaySousa99/agenda-barbearia
 
 ## Contato
 

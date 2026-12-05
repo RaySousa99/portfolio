@@ -44,7 +44,12 @@ curriculo-ray-sousa.pdf currículo em PDF
 - Dados estruturados JSON-LD (Person, ProfessionalService, WebSite, ProfilePage e lista de projetos)
 - `.htaccess` (Hostinger): entrega o Markdown para quem pede `Accept: text/markdown` e envia o cabeçalho `Link`
 
-Depois de mudar projetos ou contatos, rode `node scripts/agentes.mjs` para atualizar esses arquivos.
+Depois de mudar projetos ou contatos:
+
+```bash
+python3 scripts/miniaturas.py   # se entrou imagem nova (gera img/thumb e js/imagens.js)
+node scripts/agentes.mjs        # gera projetos/<id>.html, llms.txt, index.md, sitemap.xml e o JSON-LD
+```
 
 ## Rodar localmente
 

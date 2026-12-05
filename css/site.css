@@ -195,3 +195,5 @@ footer{border-top:1px solid var(--line)}
 .mr-8{margin-right:8px}
 .mt-28{margin-top:28px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tlink{color:inherit;text-decoration:none}
+.tlink:hover{color:var(--acc)}

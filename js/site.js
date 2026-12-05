@@ -8,9 +8,16 @@ const GH = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="
 
 // ---------- montagem dos cards ----------
 const badge = p => STATUS[p.status] ? `<span class="st st-${esc(p.status)}">${STATUS[p.status]}</span>` : '';
-const shot = p => {
+const IMG = window.IMAGENS || {};
+// imagem responsiva: o navegador escolhe a miniatura (800px) ou a original conforme a tela
+const foto = (src, sizes, alt) => {
+  const i = IMG[src];
+  const set = i ? ` srcset="${esc(i.t)} ${i.tw}w, ${esc(src)} ${i.w}w" sizes="${sizes}" width="${i.w}" height="${i.h}"` : '';
+  return `<img src="${esc(i ? i.t : src)}"${set} alt="${esc(alt)}" loading="lazy" decoding="async">`;
+};
+const shot = (p, sizes = '(max-width: 720px) 92vw, 380px') => {
   const n = p.imagens.length;
-  return `<button class="shot-btn" data-gal="${esc(p.imagens.join('|'))}" data-cap="${esc(p.titulo)}" aria-label="Ver imagens de ${esc(p.titulo)}"><img src="${esc(p.imagens[0])}" alt="${esc(p.alt || p.titulo)}" loading="lazy">${n > 1 ? `<span class="count">${n} imagens</span>` : ''}</button>`;
+  return `<button class="shot-btn" data-gal="${esc(p.imagens.join('|'))}" data-cap="${esc(p.titulo)}" aria-label="Ver imagens de ${esc(p.titulo)}">${foto(p.imagens[0], sizes, p.alt || p.titulo)}${n > 1 ? `<span class="count">${n} imagens</span>` : ''}</button>`;
 };
 // Ícones das tecnologias (mesmos da seção Habilidades)
 const ICO = {
@@ -45,7 +52,7 @@ const icone = t => {
 };
 const pills = p => `<div class="pills">${p.stack.flatMap(t => t.split(' · ')).map(t => `<span class="pill">${icone(t)}${esc(t)}</span>`).join('')}</div>`;
 const links = p => {
-  let h = '';
+  let h = `<a class="gh" href="projetos/${esc(p.id)}.html">Detalhes →</a>`;
   if (p.site) h += `<a class="gh go" href="${esc(p.site)}" target="_blank" rel="noopener">Ver site →</a>`;
   if (p.github) h += `<a class="gh" href="${esc(p.github)}" target="_blank" rel="noopener">${GH}Ver no GitHub →</a>`;
   return h ? `<div class="more">${h}</div>` : '';
@@ -53,18 +60,18 @@ const links = p => {
 const card = p => `<article class="card reveal" data-cat="${esc(p.categorias.join(' '))}">
   ${shot(p)}
   <div class="card-b">
-    <div class="title-row"><h3>${esc(p.titulo)}</h3>${badge(p)}</div>
+    <div class="title-row"><h3><a class="tlink" href="projetos/${esc(p.id)}.html">${esc(p.titulo)}</a></h3>${badge(p)}</div>
     <p class="desc">${esc(p.resumo)}</p>
     ${pills(p)}
     ${links(p)}
   </div>
 </article>`;
 const big = p => `<article class="feat reveal">
-  ${shot(p)}
+  ${shot(p, '(max-width: 1100px) 92vw, 1060px')}
   <div class="feat-txt">
     <div>
       <div class="tag-row"><span class="tag">Projeto em destaque</span>${badge(p)}</div>
-      <h3>${esc(p.titulo)}</h3>
+      <h3><a class="tlink" href="projetos/${esc(p.id)}.html">${esc(p.titulo)}</a></h3>
       <p class="desc">${esc(p.resumo)}</p>
       ${links(p)}
     </div>
