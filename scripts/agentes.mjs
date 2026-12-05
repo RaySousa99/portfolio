@@ -43,7 +43,7 @@ for (const p of projetos) {
   if (p.github) md += `- Código: ${p.github}\n`;
   md += '\n';
 }
-md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, Vite, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Go, Python, APIs REST\n- Mobile e jogos: Android, Kotlin, Jetpack Compose, Canvas 2D, Godot (aprendendo)\n- Ferramentas: Git, GitHub, Netlify, Mercado Pago, VS Code\n\n`;
+md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST\n- Ferramentas: Git, GitHub, Mercado Pago, VS Code\n- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot\n\n`;
 md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
 md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n`;
 fs.writeFileSync('index.md', md);

@@ -86,10 +86,10 @@ Tecnologias: HTML, CSS, JavaScript
 
 ## Habilidades
 
-- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, Vite, PWA
-- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Go, Python, APIs REST
-- Mobile e jogos: Android, Kotlin, Jetpack Compose, Canvas 2D, Godot (aprendendo)
-- Ferramentas: Git, GitHub, Netlify, Mercado Pago, VS Code
+- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA
+- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST
+- Ferramentas: Git, GitHub, Mercado Pago, VS Code
+- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot
 
 ## Sobre
 
