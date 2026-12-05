@@ -189,3 +189,9 @@ footer{border-top:1px solid var(--line)}
 .ct-mail:hover{color:var(--acc)}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 .foot-links a{border:0}
+.t-mute{color:var(--mute)}
+.t-17{font-size:17px}
+.h1-big{font-size:clamp(40px,6vw,64px)}
+.mr-8{margin-right:8px}
+.mt-28{margin-top:28px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

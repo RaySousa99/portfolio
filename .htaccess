@@ -1,28 +1,76 @@
-# Configuração do servidor (Hostinger / Apache / LiteSpeed). O GitHub Pages ignora este arquivo.
-Options -MultiViews
+# ============================================================
+#  Configuração do servidor — raysousa.com.br (Hostinger)
+#  O GitHub Pages ignora este arquivo.
+# ============================================================
+
+Options -MultiViews -Indexes
 DirectoryIndex index.html
+ServerSignature Off
 
 AddType text/markdown .md
 AddType text/plain .txt
 AddType application/json .json
-AddCharset utf-8 .md .txt .json .xml
+AddType font/woff2 .woff2
+AddCharset utf-8 .md .txt .json .xml .html .css .js
+
+# Limite de tamanho do que pode ser enviado ao servidor (o site não recebe uploads): 100 KB
+LimitRequestBody 102400
 
 RewriteEngine On
 
-# Força HTTPS
+# 1) Força HTTPS
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Agentes que pedem Markdown (Accept: text/markdown) recebem a versão em texto da página inicial
+# 2) Só aceita leitura (GET, HEAD, OPTIONS). Bloqueia POST/PUT/DELETE etc.
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|OPTIONS)$
+RewriteRule ^ - [F]
+
+# 3) Bloqueia arquivos e pastas ocultos (.git, .env, .htaccess...), menos /.well-known
+RewriteRule (^|/)\.(?!well-known/) - [F]
+
+# 4) Bloqueia arquivos internos que não precisam ficar públicos
+RewriteRule ^(scripts|curriculo)(/|$) - [F]
+RewriteRule ^README\.md$ - [F]
+<FilesMatch "\.(env|ini|log|sh|bak|old|orig|swp|sql|sqlite|db|config|conf|ya?ml|lock|key|pem|mjs|cjs|ts|py|zip|tar|gz|rar|7z)$|^(package(-lock)?\.json|composer\.(json|lock)|\.gitignore|\.gitattributes)$">
+  Require all denied
+</FilesMatch>
+
+# 5) Agentes que pedem Markdown recebem a versão em texto da página inicial
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteRule ^(index\.html)?$ index.md [L]
 
-# Página inicial anuncia o llms.txt e a versão em Markdown (RFC 8288)
 SetEnvIf Request_URI "^/(index\.(html|md))?$" PAGINA_INICIAL
+
 <IfModule mod_headers.c>
-  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=PAGINA_INICIAL
-  Header always append Vary Accept env=PAGINA_INICIAL
+  # Cabeçalhos de segurança
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always set X-Frame-Options "DENY"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+
+  # Cookie protegido: qualquer cookie que o servidor criar sai com Secure, HttpOnly e SameSite=Strict
+  Header always edit Set-Cookie "(?i)^((?:(?!;\s*secure).)+)$" "$1; Secure"
+  Header always edit Set-Cookie "(?i)^((?:(?!;\s*httponly).)+)$" "$1; HttpOnly"
+  Header always edit Set-Cookie "(?i)^((?:(?!;\s*samesite=).)+)$" "$1; SameSite=Strict"
+
+  # Página inicial anuncia o llms.txt e a versão em Markdown (RFC 8288)
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=PAGINA_INICIAL
+  Header always append Vary Accept env=PAGINA_INICIAL
+
+  # Cache: imagens e fontes por 30 dias; HTML sempre conferido
+  <FilesMatch "\.(webp|png|jpg|svg|woff2|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|md|txt|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>
+

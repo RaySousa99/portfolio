@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Projetos — Ray Sousa</title>
 <meta name="description" content="Todos os projetos de Ray Sousa: sites, sistemas, apps e jogos.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -22,8 +24,7 @@
 <meta name="twitter:title" content="Ray Sousa — Desenvolvedor Web & Mobile">
 <meta name="twitter:description" content="Sites, sistemas, apps e jogos do zero até a publicação. Veja meus projetos.">
 <meta name="twitter:image" content="https://raysousa.com.br/img/og.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -50,7 +51,7 @@
  <div class="page-head">
   <a class="back" href="index.html#projetos">← Voltar ao início</a>
   <p class="eyebrow">// projetos</p>
-  <h1 style="font-size:clamp(40px,6vw,64px)">Todos os projetos</h1>
+  <h1 class="h1-big">Todos os projetos</h1>
   <p class="lead">Tudo o que já construí: jogos, sistemas para empresas, sites, apps, IA e protótipos. O código de cada um está no GitHub.</p>
  </div>
  <div class="tools">
@@ -61,7 +62,7 @@
    <button class="chip" data-f="jogos" aria-pressed="false">Jogos</button>
    <button class="chip" data-f="ia" aria-pressed="false">IA</button>
   </div>
-  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar projeto</span><input id="busca" type="search" placeholder="Buscar por nome ou tecnologia" autocomplete="off"></label>
+  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr-only">Buscar projeto</span><input id="busca" type="search" placeholder="Buscar por nome ou tecnologia" autocomplete="off"></label>
  </div>
  <p class="total" id="allTotal" aria-live="polite"></p>
  <div class="cards" id="allGrid"></div>
@@ -69,7 +70,7 @@
  <div class="contact cta">
   <div class="contact-l">
    <h2>Gostou de algum projeto?</h2>
-   <p class="desc" style="font-size:17px">Posso fazer algo assim pro seu negócio ou pra sua empresa.</p>
+   <p class="desc t-17">Posso fazer algo assim pro seu negócio ou pra sua empresa.</p>
   </div>
   <div class="btns"><a class="btn pri" href="index.html#contato">Fale comigo</a><a class="btn" href="curriculo-ray-sousa.pdf" target="_blank" rel="noopener">Currículo</a></div>
  </div>
