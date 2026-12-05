@@ -9,6 +9,8 @@ José Rai Sousa Leite (Ray Sousa), Desenvolvedor Web & Full Stack. Autodidata, t
 - [Página inicial](https://raysousa.com.br/): projetos em destaque, habilidades, como trabalho, sobre e contato
 - [Página inicial em Markdown](https://raysousa.com.br/index.md): versão em texto para agentes
 - [Todos os projetos](https://raysousa.com.br/projetos.html): lista completa com filtros
+- [Sobre](https://raysousa.com.br/sobre.html): quem é Ray Sousa
+- [Contato](https://raysousa.com.br/contato.html): e-mail, WhatsApp e GitHub
 - [Currículo (PDF)](https://raysousa.com.br/curriculo-ray-sousa.pdf)
 - [Termos e privacidade](https://raysousa.com.br/privacidade.html)
 

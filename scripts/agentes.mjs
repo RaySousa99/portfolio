@@ -25,7 +25,7 @@ const stack = p => p.stack.flatMap(t => t.split(' · '));
 // llms.txt
 let llms = `# ${PESSOA.nome} — Portfólio\n\n> ${PESSOA.resumo}\n\n`;
 llms += `${PESSOA.nomeCompleto} (${PESSOA.nome}), ${PESSOA.cargo}. Autodidata, trabalha com React, Next.js, TypeScript, Node.js, Django, Go, PostgreSQL, Kotlin e Jetpack Compose.\n\n`;
-llms += `## Páginas\n\n- [Página inicial](${SITE}/): projetos em destaque, habilidades, como trabalho, sobre e contato\n- [Página inicial em Markdown](${SITE}/index.md): versão em texto para agentes\n- [Todos os projetos](${SITE}/projetos.html): lista completa com filtros\n- [Currículo (PDF)](${SITE}/curriculo-ray-sousa.pdf)\n- [Termos e privacidade](${SITE}/privacidade.html)\n\n## Projetos\n\n`;
+llms += `## Páginas\n\n- [Página inicial](${SITE}/): projetos em destaque, habilidades, como trabalho, sobre e contato\n- [Página inicial em Markdown](${SITE}/index.md): versão em texto para agentes\n- [Todos os projetos](${SITE}/projetos.html): lista completa com filtros\n- [Sobre](${SITE}/sobre.html): quem é Ray Sousa\n- [Contato](${SITE}/contato.html): e-mail, WhatsApp e GitHub\n- [Currículo (PDF)](${SITE}/curriculo-ray-sousa.pdf)\n- [Termos e privacidade](${SITE}/privacidade.html)\n\n## Projetos\n\n`;
 for (const p of projetos) {
   const link = p.site || p.github;
   llms += `- [${p.titulo}](${link})${STATUS[p.status] ? ` (${STATUS[p.status]})` : ''}: ${p.resumo}${p.github && p.site ? ` Código: ${p.github}` : ''}\n`;
@@ -49,7 +49,7 @@ md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n
 fs.writeFileSync('index.md', md);
 
 // sitemap.xml
-const urls = [['/', '1.0'], ['/projetos.html', '0.8'], ['/curriculo-ray-sousa.pdf', '0.6'], ['/privacidade.html', '0.3']];
+const urls = [['/', '1.0'], ['/projetos.html', '0.8'], ['/sobre.html', '0.7'], ['/contato.html', '0.7'], ['/curriculo-ray-sousa.pdf', '0.6'], ['/privacidade.html', '0.3']];
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   urls.map(([u, pr]) => `  <url><loc>${SITE}${u}</loc><lastmod>${hoje}</lastmod><priority>${pr}</priority></url>`).join('\n') + '\n</urlset>\n');
 
@@ -62,7 +62,7 @@ const ld = {
       description: PESSOA.resumo, url: `${SITE}/`, image: `${SITE}/img/ray.webp`, email: `mailto:${PESSOA.email}`, telephone: PESSOA.telefone,
       address: { '@type': 'PostalAddress', addressCountry: 'BR' }, sameAs: PERFIS,
       knowsAbout: ['Desenvolvimento web', 'React', 'Next.js', 'TypeScript', 'Node.js', 'Django', 'PostgreSQL', 'Kotlin', 'Desenvolvimento de jogos'] },
-    { '@type': 'ProfessionalService', '@id': orgId, name: `${PESSOA.nome} — Desenvolvimento Web`, description: 'Criação de sites, sistemas web, apps Android e jogos para pequenos negócios e empresas.',
+    { '@type': 'Organization', '@id': orgId, additionalType: 'https://schema.org/ProfessionalService', name: `${PESSOA.nome} — Desenvolvimento Web`, description: 'Criação de sites, sistemas web, apps Android e jogos para pequenos negócios e empresas.',
       url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png`, image: `${SITE}/img/og.jpg`, email: PESSOA.email, telephone: PESSOA.telefone,
       founder: { '@id': pessoaId }, areaServed: { '@type': 'Country', name: 'Brasil' }, address: { '@type': 'PostalAddress', addressCountry: 'BR' },
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', email: PESSOA.email, telephone: PESSOA.telefone, availableLanguage: 'pt-BR' },
