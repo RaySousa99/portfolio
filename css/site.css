@@ -197,3 +197,22 @@ footer{border-top:1px solid var(--line)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .tlink{color:inherit;text-decoration:none}
 .tlink:hover{color:var(--acc)}
+/* serviços e preços */
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.plano{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.plano.dest{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.plano .selo{position:absolute;top:-11px;left:22px;background:var(--acc);color:#0F1115;font:600 12px 'JetBrains Mono',monospace;padding:3px 10px;border-radius:999px}
+.plano h3{margin:0;font-size:20px}
+.pl-desc{margin:0;color:var(--mute);font-size:15px;line-height:1.6}
+.preco{margin:6px 0 0;font:700 30px 'Space Grotesk',sans-serif;color:var(--ink)}
+.preco small{display:block;font:500 13px 'JetBrains Mono',monospace;color:var(--dim)}
+.preco .sob{font:500 13px Inter,sans-serif;color:var(--dim)}
+.prazo{margin:0;font-size:14px;color:var(--soft)}
+.prazo b{color:var(--acc);font-weight:600}
+.plano .feats{margin-top:6px;font-size:14px}
+.pl-nota{margin:18px 0 0;font-size:14px;color:var(--dim);max-width:720px}
+.oferta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;margin-top:26px;padding:20px 24px;border:1px dashed var(--acc);border-radius:16px;background:#7CE0A30d}
+.oferta div{display:flex;flex-direction:column;gap:4px;max-width:640px}
+.oferta span{color:var(--mute);font-size:15px}
+.oferta b{color:var(--acc)}
+.pl-mais{margin:22px 0 0}.pl-mais a{color:var(--acc);font-weight:500}

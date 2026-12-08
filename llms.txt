@@ -27,6 +27,13 @@ José Rai Sousa Leite (Ray Sousa), Desenvolvedor Web & Full Stack. Autodidata, t
 - [BarberFlow](https://raysousa.com.br/projetos/barberflow.html) (Protótipo): Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.
 - [Agenda de Barbearia](https://raysousa.com.br/projetos/agenda-barbearia.html) (No ar): Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em "Ver com dados de exemplo". Código: https://github.com/RaySousa99/agenda-barbearia
 
+## Serviços e preços
+
+- Landing page: a partir de R$ 900 (7 a 10 dias)
+- Site institucional: a partir de R$ 1.500 (15 a 20 dias)
+- Sistema ou app: a partir de R$ 4.500 (30 dias ou mais, sob consulta)
+- Preço e prazo finais após o briefing: https://raysousa.com.br/servicos.html
+
 ## Contato
 
 - E-mail: contato@raysousa.com.br

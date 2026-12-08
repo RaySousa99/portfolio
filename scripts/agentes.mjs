@@ -31,6 +31,7 @@ for (const p of projetos) {
   const link = `${SITE}/projetos/${p.id}.html`;
   llms += `- [${p.titulo}](${link})${STATUS[p.status] ? ` (${STATUS[p.status]})` : ''}: ${p.resumo}${p.github && p.site ? ` Código: ${p.github}` : ''}\n`;
 }
+llms += `\n## Serviços e preços\n\n- Landing page: a partir de R$ 900 (7 a 10 dias)\n- Site institucional: a partir de R$ 1.500 (15 a 20 dias)\n- Sistema ou app: a partir de R$ 4.500 (30 dias ou mais, sob consulta)\n- Preço e prazo finais após o briefing: ${SITE}/servicos.html\n`;
 llms += `\n## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- GitHub: ${PESSOA.github}\n`;
 fs.writeFileSync('llms.txt', llms);
 
@@ -44,6 +45,7 @@ for (const p of projetos) {
   if (p.github) md += `- Código: ${p.github}\n`;
   md += '\n';
 }
+md += `## Serviços e preços\n\n- Landing page: a partir de R$ 900, prazo estimado de 7 a 10 dias\n- Site institucional: a partir de R$ 1.500, prazo estimado de 15 a 20 dias\n- Sistema ou app: a partir de R$ 4.500, 30 dias ou mais, sob consulta\n\nPreço e prazo finais são definidos após o briefing. Detalhes e perguntas frequentes: ${SITE}/servicos.html\n\n`;
 md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST\n- Ferramentas: Git, GitHub, Mercado Pago, VS Code\n- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot\n\n`;
 md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
 md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n`;
