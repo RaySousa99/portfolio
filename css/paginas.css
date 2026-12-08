@@ -40,3 +40,4 @@
 .legal.larga{max-width:1060px}.legal.larga>p,.legal.larga .faq,.legal.larga .entregues{max-width:820px}
 .legal .preco{color:var(--ink)}.legal .prazo{color:var(--soft)}.legal .pl-desc{color:var(--mute)}
 .legal .plano .feats,.legal .feats{padding-left:0}
+.legal .pl-mensal{color:var(--mute)}

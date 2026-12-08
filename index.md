@@ -89,6 +89,7 @@ Tecnologias: HTML, CSS, JavaScript
 - Landing page: a partir de R$ 900, prazo estimado de 7 a 10 dias
 - Site institucional: a partir de R$ 1.500, prazo estimado de 15 a 20 dias
 - Sistema ou app: a partir de R$ 4.500, 30 dias ou mais, sob consulta
+- Plano de hospedagem e manutenção: a partir de R$ 59/mês (sistemas e apps a partir de R$ 149/mês)
 
 Preço e prazo finais são definidos após o briefing. Detalhes e perguntas frequentes: https://raysousa.com.br/servicos.html
 
