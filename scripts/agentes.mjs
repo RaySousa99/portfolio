@@ -11,7 +11,7 @@ const PESSOA = {
   cargo: 'Desenvolvedor Web & Full Stack',
   email: 'contato@raysousa.com.br', telefone: '+55 19 99999-3744', whatsapp: 'https://wa.me/5519999993744',
   github: 'https://github.com/RaySousa99',
-  resumo: 'Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Disponível para projetos freelance e vagas de desenvolvedor web.'
+  resumo: 'Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Atendo pequenos negócios e empresas com sites, sistemas e apps sob medida.'
 };
 const PERFIS = [PESSOA.github, 'https://raysousa99.github.io/portfolio/'];
 
@@ -47,10 +47,11 @@ for (const p of projetos) {
 }
 md += `## Serviços e preços\n\n- Landing page: a partir de R$ 900, prazo estimado de 7 a 10 dias\n- Site institucional: a partir de R$ 1.500, prazo estimado de 15 a 20 dias\n- Sistema ou app: a partir de R$ 4.500, 30 dias ou mais, sob consulta\n- Plano de hospedagem e manutenção: a partir de R$ 59/mês (sistemas e apps a partir de R$ 149/mês)\n\nPreço e prazo finais são definidos após o briefing. Detalhes e perguntas frequentes: ${SITE}/servicos.html\n\n`;
 md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST\n- Ferramentas: Git, GitHub, Mercado Pago, VS Code\n- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot\n\n`;
-md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
+md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje atendo pequenos negócios e empresas com sites, sistemas e apps sob medida, e sigo aprofundando em back-end.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
 md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n`;
 fs.writeFileSync('index.md', md);
 
+const WA = msg => 'https://wa.me/5519999993744?text=' + encodeURIComponent(msg);
 // páginas de cada projeto
 const imgCtx = { window: {} }; vm.createContext(imgCtx);
 vm.runInContext(fs.readFileSync('js/imagens.js', 'utf8'), imgCtx);
@@ -116,6 +117,21 @@ for (const p of projetos) {
 <script type="application/ld+json">${JSON.stringify(ldp)}</script>
 </head>
 <body>
+<header id="top">
+ <div class="wrap nav">
+  <a class="logo" href="../" aria-label="Ray Sousa, ir para o início"><span class="br br-l">&lt;</span>ray<b>.</b>sousa<span class="sl">/</span><span class="br br-r">&gt;</span></a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="links">
+   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav class="links" id="links">
+   <a href=".././" aria-current="page">Início</a>
+   <a href="../projetos.html">Projetos</a>
+   <a href="../servicos.html">Serviços</a>
+   <a href="../sobre.html">Sobre</a>
+   <a href="../contato.html">Contato</a>
+  </nav>
+ </div>
+</header>
 <div class="grid-bg" aria-hidden="true"></div>
 <main class="wrap legal proj">
  <nav class="crumbs" aria-label="Você está em"><a href="../">Início</a><span>/</span><a href="../projetos.html">Projetos</a><span>/</span><span>${esc(p.titulo)}</span></nav>
@@ -127,13 +143,14 @@ for (const p of projetos) {
  <h2>Tecnologias</h2>
  <div class="pills">${stack(p).map(pill).join('')}</div>
  ${galeria ? `<h2>Mais imagens</h2><div class="proj-gal">${galeria}</div>` : ''}
- <div class="proj-cta"><div><strong>Quer um projeto assim para o seu negócio?</strong><span>Sites, sistemas e apps do zero até a publicação.</span></div><a class="btn btn-p" href="../contato.html">Fale comigo →</a></div>
+ <div class="proj-cta"><div><strong>Quer um projeto assim para o seu negócio?</strong><span>Sites, sistemas e apps do zero até a publicação.</span></div><a class="btn btn-p" href="${WA(`Olá, Ray! Vi o projeto ${p.titulo} no seu portfólio e quero algo parecido.`)}" target="_blank" rel="noopener">Falar no WhatsApp →</a></div>
  <h2>Outros projetos</h2>
  <div class="proj-outros">${outros}</div>
 </main>
 <footer>
- <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono">feito com código, café e paciência</span></span><nav class="foot-links" aria-label="Rodapé"><a href="../servicos.html">Serviços</a><a href="../sobre.html">Sobre</a><a href="../contato.html">Contato</a><a href="../privacidade.html">Termos e privacidade</a></nav></div>
+ <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono">feito com código, café e paciência</span></span><nav class="foot-links" aria-label="Rodapé"><a href="../projetos.html">Projetos</a><a href="../servicos.html">Serviços</a><a href="../sobre.html">Sobre</a><a href="../contato.html">Contato</a><a href="../privacidade.html">Termos e privacidade</a></nav></div>
 </footer>
+<script src="../js/nav.js"></script>
 </body>
 </html>
 `;

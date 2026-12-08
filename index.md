@@ -1,6 +1,6 @@
 # Ray Sousa — Desenvolvedor Web & Full Stack
 
-Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Disponível para projetos freelance e vagas de desenvolvedor web.
+Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Atendo pequenos negócios e empresas com sites, sistemas e apps sob medida.
 
 ## Projetos
 
@@ -102,7 +102,7 @@ Preço e prazo finais são definidos após o briefing. Detalhes e perguntas freq
 
 ## Sobre
 
-Sou José Rai Sousa Leite, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje estou aprofundando em back-end e procuro oportunidades como desenvolvedor web.
+Sou José Rai Sousa Leite, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje atendo pequenos negócios e empresas com sites, sistemas e apps sob medida, e sigo aprofundando em back-end.
 
 Currículo: https://raysousa.com.br/curriculo-ray-sousa.pdf
 

@@ -218,3 +218,6 @@ footer{border-top:1px solid var(--line)}
 .pl-mais{margin:22px 0 0}.pl-mais a{color:var(--acc);font-weight:500}
 .pl-mensal{margin:12px 0 0;padding:14px 18px;border:1px solid var(--line2);border-radius:12px;background:var(--card);font-size:15px;color:var(--mute);max-width:820px}
 .pl-mensal b{color:var(--ink)}
+.links a[aria-current="page"]{color:var(--acc)}
+.pl-btn{margin-top:auto;width:100%;text-decoration:none}
+.plano .feats{margin-bottom:8px}
