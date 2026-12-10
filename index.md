@@ -34,6 +34,20 @@ Tecnologias: HTML5, CSS3, JavaScript, WhatsApp, Responsivo
 - Site: https://raysousa99.github.io/doce-encanto/
 - Código: https://github.com/RaySousa99/doce-encanto
 
+### JD Instalações — Protótipo
+
+Site de alto padrão para uma empresa de rodapés, piso vinílico, revestimentos e boiseries em São Paulo: visual escuro com dourado, animações, menu próprio para celular, tablet e computador, e formulário de orçamento que monta a mensagem e abre o WhatsApp da empresa.
+
+- Animações de entrada, letreiro de serviços e seções que aparecem ao rolar
+- Menu em tela cheia no celular e botão flutuante do WhatsApp
+- Orçamento com escolha de serviços e mensagem pronta no WhatsApp
+- Respeita a preferência de reduzir movimento
+
+Tecnologias: HTML5, CSS3, JavaScript, WhatsApp, Responsivo
+
+- Site: https://raysousa99.github.io/jd-instalacoes/
+- Código: https://github.com/RaySousa99/jd-instalacoes
+
 ### Gestão de Segurança — No ar
 
 Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).

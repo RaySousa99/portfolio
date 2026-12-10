@@ -50,6 +50,25 @@ window.PROJETOS = [
     destaque: true
   },
   {
+    id: 'jd-instalacoes',
+    titulo: 'JD Instalações',
+    resumo: 'Site de alto padrão para uma empresa de rodapés, piso vinílico, revestimentos e boiseries em São Paulo: visual escuro com dourado, animações, menu próprio para celular, tablet e computador, e formulário de orçamento que monta a mensagem e abre o WhatsApp da empresa.',
+    recursos: [
+      'Animações de entrada, letreiro de serviços e seções que aparecem ao rolar',
+      'Menu em tela cheia no celular e botão flutuante do WhatsApp',
+      'Orçamento com escolha de serviços e mensagem pronta no WhatsApp',
+      'Respeita a preferência de reduzir movimento'
+    ],
+    status: 'prototipo',
+    categorias: ['web'],
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp', 'Responsivo'],
+    imagens: ['img/jd-instalacoes.webp', 'img/jd-instalacoes-secoes.webp', 'img/jd-instalacoes-mobile.webp'],
+    alt: 'Site da JD Instalações no computador e no celular, em grafite e dourado',
+    site: 'https://raysousa99.github.io/jd-instalacoes/',
+    github: 'https://github.com/RaySousa99/jd-instalacoes',
+    destaque: true
+  },
+  {
     id: 'gestao-seguranca',
     titulo: 'Gestão de Segurança',
     resumo: 'Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).',
