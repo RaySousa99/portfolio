@@ -17,7 +17,7 @@ def header(pre, atual):
  </div>
 </header>'''
 def footer_links(pre):
-    return f'<nav class="foot-links" aria-label="Rodapé"><a href="{pre}projetos.html">Projetos</a><a href="{pre}servicos.html">Serviços</a><a href="{pre}sobre.html">Sobre</a><a href="{pre}contato.html">Contato</a><a href="{pre}privacidade.html">Termos e privacidade</a></nav>'
+    return f'<nav class="foot-links" aria-label="Rodapé"><a href="{pre}projetos.html">Projetos</a><a href="{pre}servicos.html">Serviços</a><a href="{pre}sobre.html">Sobre</a><a href="{pre}contato.html">Contato</a><a href="https://www.linkedin.com/in/raysousaleite/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/raysousa.tech/" target="_blank" rel="noopener">Instagram</a><a href="{pre}privacidade.html">Termos e privacidade</a></nav>'
 WA_GERAL = wa('Olá, Ray! Vi seu portfólio e quero conversar sobre um projeto.')
 
 if __name__ == '__main__':

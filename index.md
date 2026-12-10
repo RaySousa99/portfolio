@@ -112,3 +112,5 @@ Currículo: https://raysousa.com.br/curriculo-ray-sousa.pdf
 - WhatsApp: https://wa.me/5519999993744
 - Site: https://raysousa.com.br/
 - GitHub: https://github.com/RaySousa99
+- LinkedIn: https://www.linkedin.com/in/raysousaleite/
+- Instagram: https://www.instagram.com/raysousa.tech/

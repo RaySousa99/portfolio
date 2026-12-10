@@ -13,7 +13,7 @@ const PESSOA = {
   github: 'https://github.com/RaySousa99',
   resumo: 'Desenvolvedor independente no Brasil. Crio sites, sistemas, apps Android e jogos do zero até a publicação. Atendo pequenos negócios e empresas com sites, sistemas e apps sob medida.'
 };
-const PERFIS = [PESSOA.github, 'https://raysousa99.github.io/portfolio/'];
+const PERFIS = [PESSOA.github, 'https://www.linkedin.com/in/raysousaleite/', 'https://www.instagram.com/raysousa.tech/', 'https://raysousa99.github.io/portfolio/'];
 
 const ctx = { window: {} }; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync('js/projetos.js', 'utf8'), ctx);
@@ -32,7 +32,7 @@ for (const p of projetos) {
   llms += `- [${p.titulo}](${link})${STATUS[p.status] ? ` (${STATUS[p.status]})` : ''}: ${p.resumo}${p.github && p.site ? ` Código: ${p.github}` : ''}\n`;
 }
 llms += `\n## Serviços e preços\n\n- Landing page: a partir de R$ 900 (7 a 10 dias)\n- Site institucional: a partir de R$ 1.500 (15 a 20 dias)\n- Sistema ou app: a partir de R$ 4.500 (30 dias ou mais, sob consulta)\n- Plano de hospedagem e manutenção: a partir de R$ 59/mês\n- Preço e prazo finais após o briefing: ${SITE}/servicos.html\n`;
-llms += `\n## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- GitHub: ${PESSOA.github}\n`;
+llms += `\n## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- GitHub: ${PESSOA.github}\n- LinkedIn: https://www.linkedin.com/in/raysousaleite/\n- Instagram: https://www.instagram.com/raysousa.tech/\n`;
 fs.writeFileSync('llms.txt', llms);
 
 // index.md (versão Markdown da página inicial)
@@ -48,7 +48,7 @@ for (const p of projetos) {
 md += `## Serviços e preços\n\n- Landing page: a partir de R$ 900, prazo estimado de 7 a 10 dias\n- Site institucional: a partir de R$ 1.500, prazo estimado de 15 a 20 dias\n- Sistema ou app: a partir de R$ 4.500, 30 dias ou mais, sob consulta\n- Plano de hospedagem e manutenção: a partir de R$ 59/mês (sistemas e apps a partir de R$ 149/mês)\n\nPreço e prazo finais são definidos após o briefing. Detalhes e perguntas frequentes: ${SITE}/servicos.html\n\n`;
 md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST\n- Ferramentas: Git, GitHub, Mercado Pago, VS Code\n- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot\n\n`;
 md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje atendo pequenos negócios e empresas com sites, sistemas e apps sob medida, e sigo aprofundando em back-end.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
-md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n`;
+md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n- LinkedIn: https://www.linkedin.com/in/raysousaleite/\n- Instagram: https://www.instagram.com/raysousa.tech/\n`;
 fs.writeFileSync('index.md', md);
 
 const WA = msg => 'https://wa.me/5519999993744?text=' + encodeURIComponent(msg);
@@ -148,7 +148,7 @@ for (const p of projetos) {
  <div class="proj-outros">${outros}</div>
 </main>
 <footer>
- <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono">feito com código, café e paciência</span></span><nav class="foot-links" aria-label="Rodapé"><a href="../projetos.html">Projetos</a><a href="../servicos.html">Serviços</a><a href="../sobre.html">Sobre</a><a href="../contato.html">Contato</a><a href="../privacidade.html">Termos e privacidade</a></nav></div>
+ <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono">feito com código, café e paciência</span></span><nav class="foot-links" aria-label="Rodapé"><a href="../projetos.html">Projetos</a><a href="../servicos.html">Serviços</a><a href="../sobre.html">Sobre</a><a href="../contato.html">Contato</a><a href="https://www.linkedin.com/in/raysousaleite/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/raysousa.tech/" target="_blank" rel="noopener">Instagram</a><a href="../privacidade.html">Termos e privacidade</a></nav></div>
 </footer>
 <script src="../js/nav.js"></script>
 </body>
