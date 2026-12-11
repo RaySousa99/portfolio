@@ -128,3 +128,11 @@ Currículo: https://raysousa.com.br/curriculo-ray-sousa.pdf
 - GitHub: https://github.com/RaySousa99
 - LinkedIn: https://www.linkedin.com/in/raysousaleite/
 - Instagram: https://www.instagram.com/raysousa.tech/
+
+## Páginas do site
+
+- [Sobre](https://raysousa.com.br/sobre.html)
+- [Contato](https://raysousa.com.br/contato.html)
+- [Serviços e preços](https://raysousa.com.br/servicos.html)
+- [Todos os projetos](https://raysousa.com.br/projetos.html)
+- [Termos de uso e privacidade](https://raysousa.com.br/privacidade.html)

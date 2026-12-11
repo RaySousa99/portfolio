@@ -49,6 +49,7 @@ md += `## Serviços e preços\n\n- Landing page: a partir de R$ 900, prazo estim
 md += `## Habilidades\n\n- Front-end: HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind, PWA\n- Back-end: Node.js, Django, Django REST, Supabase, PostgreSQL, WebSocket, Python, APIs REST\n- Ferramentas: Git, GitHub, Mercado Pago, VS Code\n- Aprendendo agora: Vite, Go, Netlify, Android, Kotlin, Jetpack Compose, Canvas 2D, Godot\n\n`;
 md += `## Sobre\n\nSou ${PESSOA.nomeCompleto}, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade e colocando no ar. Estudo por conta própria, com cursos, documentação e ferramentas de IA. Hoje atendo pequenos negócios e empresas com sites, sistemas e apps sob medida, e sigo aprofundando em back-end.\n\nCurrículo: ${SITE}/curriculo-ray-sousa.pdf\n\n`;
 md += `## Contato\n\n- E-mail: ${PESSOA.email}\n- WhatsApp: ${PESSOA.whatsapp}\n- Site: ${SITE}/\n- GitHub: ${PESSOA.github}\n- LinkedIn: https://www.linkedin.com/in/raysousaleite/\n- Instagram: https://www.instagram.com/raysousa.tech/\n`;
+md += `\n## Páginas do site\n\n- [Sobre](${SITE}/sobre.html)\n- [Contato](${SITE}/contato.html)\n- [Serviços e preços](${SITE}/servicos.html)\n- [Todos os projetos](${SITE}/projetos.html)\n- [Termos de uso e privacidade](${SITE}/privacidade.html)\n`;
 fs.writeFileSync('index.md', md);
 
 const WA = msg => 'https://wa.me/5519999993744?text=' + encodeURIComponent(msg);
