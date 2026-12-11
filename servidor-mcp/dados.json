@@ -1,0 +1,233 @@
+{
+  "projetos": [
+    {
+      "nome": "Chronicles of Eldoria",
+      "resumo": "RPG de ação 2D online para Android e PC, com contas, servidor próprio e pagamentos reais. Também criei o painel administrativo com editor de mapas.",
+      "status": "No ar",
+      "categorias": [
+        "jogos",
+        "mobile",
+        "web"
+      ],
+      "tecnologias": [
+        "JavaScript",
+        "Canvas 2D",
+        "Node.js",
+        "WebSocket",
+        "Supabase",
+        "PostgreSQL",
+        "Go",
+        "Mercado Pago",
+        "Android",
+        "Windows"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/eldoria.html",
+      "site": "https://chronicles-of-eldoria.netlify.app/",
+      "codigo": null
+    },
+    {
+      "nome": "DeliveryHub",
+      "resumo": "Plataforma full stack de delivery: loja online com checkout e PIX (QR Code no padrão do Banco Central) e painel administrativo com pedidos, cardápio, entregas, cupons, financeiro, relatórios, cargos, 2FA e backups. Mais de 200 testes automatizados.",
+      "status": null,
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "Django",
+        "Django REST",
+        "PostgreSQL",
+        "Next.js",
+        "TypeScript",
+        "Tailwind"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/deliveryhub.html",
+      "site": null,
+      "codigo": "https://github.com/RaySousa99/deliveryhub"
+    },
+    {
+      "nome": "Doce Encanto",
+      "resumo": "Site de encomendas para confeitaria artesanal: cardápio com filtros, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.",
+      "status": "No ar",
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WhatsApp",
+        "Responsivo"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/doce-encanto.html",
+      "site": "https://raysousa99.github.io/doce-encanto/",
+      "codigo": "https://github.com/RaySousa99/doce-encanto"
+    },
+    {
+      "nome": "JD Instalações",
+      "resumo": "Site de alto padrão para uma empresa de rodapés, piso vinílico, revestimentos e boiseries em São Paulo: visual escuro com dourado, animações, menu próprio para celular, tablet e computador, e formulário de orçamento que monta a mensagem e abre o WhatsApp da empresa.",
+      "status": "Protótipo",
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WhatsApp",
+        "Responsivo"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/jd-instalacoes.html",
+      "site": "https://raysousa99.github.io/jd-instalacoes/",
+      "codigo": "https://github.com/RaySousa99/jd-instalacoes"
+    },
+    {
+      "nome": "Gestão de Segurança",
+      "resumo": "Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).",
+      "status": "No ar",
+      "categorias": [
+        "web",
+        "mobile"
+      ],
+      "tecnologias": [
+        "React",
+        "Vite",
+        "Supabase",
+        "PWA",
+        "Go",
+        "Android"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/gestao-seguranca.html",
+      "site": "https://raysousa99.github.io/gestao-seguranca/",
+      "codigo": "https://github.com/RaySousa99/gestao-seguranca"
+    },
+    {
+      "nome": "N.E.X.U.S.",
+      "resumo": "Assistente de IA pessoal inspirado no J.A.R.V.I.S., para Windows 11 e Android: conversa por voz sem botões, memória editável, visão quando autorizado e automação de tarefas com permissões e auditoria. Usa IA híbrida, local e na nuvem, e funciona offline. O código é fechado e o produto vai ser vendido por assinatura.",
+      "status": "Em desenvolvimento",
+      "categorias": [
+        "ia",
+        "mobile"
+      ],
+      "tecnologias": [
+        "Python",
+        "FastAPI",
+        "Ollama",
+        "Claude API",
+        "Tauri",
+        "Three.js",
+        "Kotlin"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/nexus.html",
+      "site": null,
+      "codigo": "https://github.com/RaySousa99/NEXUS-showcase"
+    },
+    {
+      "nome": "Cire",
+      "resumo": "Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz \"Cire\". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.",
+      "status": "Em desenvolvimento",
+      "categorias": [
+        "ia"
+      ],
+      "tecnologias": [
+        "Python",
+        "SpeechRecognition",
+        "pyttsx3",
+        "Gemini API",
+        "Claude API"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/cire.html",
+      "site": null,
+      "codigo": "https://github.com/RaySousa99/ia_assistent"
+    },
+    {
+      "nome": "AgroGestor",
+      "resumo": "App Android de gestão da frota agrícola: máquinas, implementos associados aos tratores com regras transacionais e operações da fazenda, com painel de indicadores e banco local que funciona sem internet. Testes unitários e instrumentados, e o GitHub gera o APK a cada envio.",
+      "status": "Em desenvolvimento",
+      "categorias": [
+        "mobile"
+      ],
+      "tecnologias": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material 3",
+        "Room",
+        "MVVM"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/agrogestor.html",
+      "site": null,
+      "codigo": "https://github.com/RaySousa99/agrogestor"
+    },
+    {
+      "nome": "BarberFlow",
+      "resumo": "Sistema de gestão e agendamento para barbearias: o cliente agenda em 4 passos, adiciona combos e compra produtos; o dono controla agenda, serviços, cupons, pedidos, clientes e as cores e a marca da barbearia.",
+      "status": "Protótipo",
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "shadcn/ui",
+        "Framer Motion"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/barberflow.html",
+      "site": null,
+      "codigo": "https://github.com/RaySousa99/barberflow"
+    },
+    {
+      "nome": "Agenda de Barbearia",
+      "resumo": "Sistema de agendamento para barbearias: agenda do dono com status automáticos, página para o cliente agendar, lembretes no WhatsApp, lista de espera e clube de assinatura. Abra e toque em \"Ver com dados de exemplo\".",
+      "status": "No ar",
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/agenda-barbearia.html",
+      "site": "https://raysousa99.github.io/agenda-barbearia/",
+      "codigo": "https://github.com/RaySousa99/agenda-barbearia"
+    }
+  ],
+  "servicos": {
+    "servicos": [
+      {
+        "nome": "Landing page",
+        "a_partir_de": "R$ 900",
+        "prazo": "7 a 10 dias"
+      },
+      {
+        "nome": "Site institucional",
+        "a_partir_de": "R$ 1.500",
+        "prazo": "15 a 20 dias"
+      },
+      {
+        "nome": "Sistema ou app",
+        "a_partir_de": "R$ 4.500",
+        "prazo": "30 dias ou mais, sob consulta"
+      }
+    ],
+    "plano_mensal": {
+      "nome": "Hospedagem e manutenção",
+      "a_partir_de": "R$ 59/mês",
+      "sistemas_e_apps": "a partir de R$ 149/mês"
+    },
+    "observacao": "Preço e prazo finais são definidos depois do briefing.",
+    "detalhes": "https://raysousa.com.br/servicos.html"
+  },
+  "contato": {
+    "email": "contato@raysousa.com.br",
+    "whatsapp": "(19) 99999-3744",
+    "linkedin": "https://www.linkedin.com/in/raysousaleite/",
+    "instagram": "https://www.instagram.com/raysousa.tech/",
+    "github": "https://github.com/RaySousa99",
+    "paginas": {
+      "sobre": "https://raysousa.com.br/sobre.html",
+      "contato": "https://raysousa.com.br/contato.html",
+      "termos_e_privacidade": "https://raysousa.com.br/privacidade.html"
+    }
+  }
+}

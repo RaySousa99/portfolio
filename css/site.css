@@ -166,6 +166,11 @@ footer{border-top:1px solid var(--line)}
 
 /* ver todos */
 .all{display:flex;justify-content:center;margin-top:36px}
+.home-search{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:36px}
+.home-search .search{flex:1 1 280px;max-width:420px}
+.home-search select{min-height:46px;border-radius:999px;border:1px solid var(--line2);background:#161A21;color:var(--ink);font:15px Inter,sans-serif;padding:0 16px;cursor:pointer}
+.home-search .btn{min-height:46px;border-radius:999px}
+.home-search + .all{margin-top:18px}
 .btn svg{margin-left:8px}
 
 /* página de projetos */

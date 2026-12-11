@@ -191,3 +191,54 @@ html = /<!-- json-ld:inicio[\s\S]*?json-ld:fim -->/.test(html)
   : html.replace('</head>', bloco + '\n</head>');
 fs.writeFileSync('index.html', html);
 console.log(`ok: ${projetos.length} projetos`);
+
+// Servidor MCP (servidor-mcp/index.php): dados que as ferramentas devolvem
+const dadosMcp = {
+  projetos: projetos.map(p => ({
+    nome: p.titulo, resumo: p.resumo, status: STATUS[p.status] || null, categorias: p.categorias,
+    tecnologias: stack(p), pagina: `${SITE}/projetos/${p.id}.html`, site: p.site || null, codigo: p.github || null
+  })),
+  servicos: {
+    servicos: [
+      { nome: 'Landing page', a_partir_de: 'R$ 900', prazo: '7 a 10 dias' },
+      { nome: 'Site institucional', a_partir_de: 'R$ 1.500', prazo: '15 a 20 dias' },
+      { nome: 'Sistema ou app', a_partir_de: 'R$ 4.500', prazo: '30 dias ou mais, sob consulta' }
+    ],
+    plano_mensal: { nome: 'Hospedagem e manutenção', a_partir_de: 'R$ 59/mês', sistemas_e_apps: 'a partir de R$ 149/mês' },
+    observacao: 'Preço e prazo finais são definidos depois do briefing.',
+    detalhes: `${SITE}/servicos.html`
+  },
+  contato: {
+    email: PESSOA.email, whatsapp: '(19) 99999-3744',
+    linkedin: 'https://www.linkedin.com/in/raysousaleite/', instagram: 'https://www.instagram.com/raysousa.tech/', github: PESSOA.github,
+    paginas: { sobre: `${SITE}/sobre.html`, contato: `${SITE}/contato.html`, termos_e_privacidade: `${SITE}/privacidade.html` }
+  }
+};
+fs.mkdirSync('servidor-mcp', { recursive: true });
+fs.writeFileSync('servidor-mcp/dados.json', JSON.stringify(dadosMcp, null, 2) + '\n');
+
+// MCP Server Card (SEP-1649 / SEP-2127): /.well-known/mcp/server-card.json e /mcp/server-card
+const VERSAO_MCP = (fs.readFileSync('servidor-mcp/index.php', 'utf8').match(/VERSAO_SERVIDOR = '([^']+)'/) || [])[1] || '1.0.0';
+const card = {
+  $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json',
+  name: 'br.com.raysousa/portfolio',
+  version: VERSAO_MCP,
+  title: 'Ray Sousa — Portfólio',
+  description: 'Projetos, serviços com preços iniciais e contato de Ray Sousa, desenvolvedor web e mobile.',
+  websiteUrl: `${SITE}/`,
+  repository: { url: 'https://github.com/RaySousa99/portfolio', source: 'github', subfolder: 'servidor-mcp' },
+  icons: [{ src: `${SITE}/apple-touch-icon.png`, mimeType: 'image/png', sizes: ['180x180'] }],
+  remotes: [{ type: 'streamable-http', url: `${SITE}/mcp`, supportedProtocolVersions: ['2025-11-25', '2025-06-18', '2025-03-26'] }],
+  // Campos abaixo repetem o que o servidor informa no initialize, para leitores do rascunho SEP-1649
+  serverInfo: { name: 'raysousa-portfolio', title: 'Ray Sousa — Portfólio', version: VERSAO_MCP },
+  transport: { type: 'streamable-http', endpoint: `${SITE}/mcp` },
+  capabilities: { tools: { listChanged: false } },
+  authentication: { required: false },
+  tools: [
+    { name: 'listar_projetos', description: 'Lista os projetos do portfólio, com filtro por categoria e busca.' },
+    { name: 'ver_servicos_e_precos', description: 'Serviços oferecidos, preços iniciais, prazos e plano mensal.' },
+    { name: 'obter_contato', description: 'E-mail, WhatsApp, LinkedIn, Instagram e GitHub.' }
+  ]
+};
+fs.mkdirSync('.well-known/mcp', { recursive: true });
+fs.writeFileSync('.well-known/mcp/server-card.json', JSON.stringify(card, null, 2) + '\n');

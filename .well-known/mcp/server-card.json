@@ -1,0 +1,64 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "br.com.raysousa/portfolio",
+  "version": "1.0.0",
+  "title": "Ray Sousa — Portfólio",
+  "description": "Projetos, serviços com preços iniciais e contato de Ray Sousa, desenvolvedor web e mobile.",
+  "websiteUrl": "https://raysousa.com.br/",
+  "repository": {
+    "url": "https://github.com/RaySousa99/portfolio",
+    "source": "github",
+    "subfolder": "servidor-mcp"
+  },
+  "icons": [
+    {
+      "src": "https://raysousa.com.br/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://raysousa.com.br/mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "serverInfo": {
+    "name": "raysousa-portfolio",
+    "title": "Ray Sousa — Portfólio",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://raysousa.com.br/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "tools": [
+    {
+      "name": "listar_projetos",
+      "description": "Lista os projetos do portfólio, com filtro por categoria e busca."
+    },
+    {
+      "name": "ver_servicos_e_precos",
+      "description": "Serviços oferecidos, preços iniciais, prazos e plano mensal."
+    },
+    {
+      "name": "obter_contato",
+      "description": "E-mail, WhatsApp, LinkedIn, Instagram e GitHub."
+    }
+  ]
+}

@@ -34,8 +34,20 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # 2) Só aceita leitura (GET, HEAD, OPTIONS). Bloqueia POST/PUT/DELETE etc.
+#    Exceção: o servidor MCP (/mcp) recebe POST com JSON-RPC (só leitura, ver servidor-mcp/index.php)
 RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|OPTIONS)$
+RewriteCond %{REQUEST_URI} !^/(mcp/?|servidor-mcp/index\.php)$
 RewriteRule ^ - [F]
+
+# 2b) Servidor MCP e Server Card
+RewriteRule ^mcp/?$ servidor-mcp/index.php [L]
+RewriteRule ^mcp/server-card(\.json)?$ .well-known/mcp/server-card.json [L]
+RewriteRule ^\.well-known/mcp\.json$ .well-known/mcp/server-card.json [L]
+
+# 2c) Endereços em inglês para Sobre, Contato e Termos (mesmas páginas; o canonical aponta para a versão em português)
+RewriteRule ^about/?$ sobre.html [L]
+RewriteRule ^contact/?$ contato.html [L]
+RewriteRule ^(terms|privacy|legal)/?$ privacidade.html [L]
 
 # 3) Bloqueia arquivos e pastas ocultos (.git, .env, .htaccess...), menos /.well-known
 RewriteRule (^|/)\.(?!well-known/) - [F]
@@ -52,6 +64,8 @@ RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteRule ^(index\.html)?$ index.md [L]
 
 SetEnvIf Request_URI "^/(index\.(html|md))?$" PAGINA_INICIAL
+SetEnvIf Request_URI "^/(mcp|servidor-mcp/|\.well-known/)" AGENTE_API
+SetEnvIf Request_URI "^/\.well-known/mcp" CARTAO_MCP
 
 <IfModule mod_headers.c>
   # Cabeçalhos de segurança
@@ -70,6 +84,11 @@ SetEnvIf Request_URI "^/(index\.(html|md))?$" PAGINA_INICIAL
   Header always edit Set-Cookie "(?i)^((?:(?!;\s*secure).)+)$" "$1; Secure"
   Header always edit Set-Cookie "(?i)^((?:(?!;\s*httponly).)+)$" "$1; HttpOnly"
   Header always edit Set-Cookie "(?i)^((?:(?!;\s*samesite=).)+)$" "$1; SameSite=Strict"
+
+  # Server Card e servidor MCP podem ser lidos por clientes de outros sites (CORS)
+  Header always unset Cross-Origin-Resource-Policy env=AGENTE_API
+  Header always set Access-Control-Allow-Origin "*" env=CARTAO_MCP
+  Header set Cache-Control "public, max-age=3600" env=CARTAO_MCP
 
   # Página inicial anuncia o llms.txt e a versão em Markdown (RFC 8288)
   Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=PAGINA_INICIAL

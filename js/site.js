@@ -108,6 +108,13 @@ if (grid) {
     cat = ch.dataset.f; render();
   }));
   $('busca').addEventListener('input', e => { q = norm(e.target.value.trim()); render(); });
+  // chegou pela busca da página inicial (projetos.html?q=...&categoria=...)
+  const params = new URLSearchParams(location.search);
+  const q0 = (params.get('q') || '').slice(0, 100).trim();
+  if (q0) { $('busca').value = q0; q = norm(q0); }
+  const c0 = params.get('categoria');
+  const chip0 = c0 && document.querySelector(`.chip[data-f="${CSS.escape(c0)}"]`);
+  if (chip0) { document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip0)); cat = c0; }
   render();
 }
 
