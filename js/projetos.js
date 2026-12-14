@@ -94,6 +94,25 @@ window.PROJETOS = [
     destaque: true
   },
   {
+    id: 'nexcode',
+    titulo: 'NEXCODE',
+    resumo: 'Meu próprio editor de código para Windows, no estilo do VS Code. Cria projetos em várias linguagens já configurados (até Django com ambiente virtual), roda tudo com um clique e completa a linha inteira com Tab. Também tem terminal, Git, depurador e site que atualiza sozinho enquanto você edita. Vai ser gratuito.',
+    recursos: [
+      'Editor Monaco (o mesmo do VS Code) com abas, editor dividido e temas',
+      'Tab completa a linha inteira e correção automática enquanto digita',
+      'Terminal integrado, depurador Node.js, painel de portas e Git (commit, enviar e receber)',
+      'Site atualiza em tempo real ao salvar, inclusive em projetos Django',
+      'Interface em português, inglês e espanhol, com atalhos editáveis'
+    ],
+    status: 'dev',
+    categorias: ['web'],
+    stack: ['Electron', 'Monaco Editor', 'xterm.js', 'Node.js', 'JavaScript', 'Git'],
+    imagens: ['img/nexcode.webp', 'img/nexcode-recursos.webp', 'img/nexcode-boas-vindas.webp'],
+    alt: 'Capa do NEXCODE: logo hexagonal azul e ciano ao lado do editor aberto com um projeto Django, editor dividido e terminal',
+    github: 'https://github.com/RaySousa99/NEXCODE',
+    destaque: false
+  },
+  {
     id: 'cire',
     titulo: 'Cire',
     resumo: 'Assistente virtual para Windows que ouve pelo microfone e acorda quando você diz "Cire". Entende pedidos naturais com IA, conversa e executa tarefas: abre programas e sites, toca músicas, pesquisa e cria pastas e arquivos.',
