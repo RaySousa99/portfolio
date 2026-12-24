@@ -130,14 +130,30 @@ navLinks.addEventListener('click', e => { if (e.target.tagName === 'A') { navLin
 const cv = $('rain');
 if (cv) {
   const ctx = cv.getContext('2d');
-  const natal = document.documentElement.dataset.tema === 'natal';
-  const words = natal ? ['*','·','+','❄','·','*','✦','·','{ }','</>','·','*'] : ['const','=>','{ }','let','async','await','return','0','1','</>','fn()','if','.map','[ ]','===','npm','git','SQL','api','null','true','&&','//','div','node','res','req','JSON'];
+  const tema = document.documentElement.dataset.tema || '';
+  const natal = tema === 'natal', anoNovo = tema === 'ano-novo';
+  const words = natal ? ['*','·','+','❄','·','*','✦','·','{ }','</>','·','*'] : anoNovo ? ['✦','·','2027','*','✧','·','+','</>','·','✦'] : ['const','=>','{ }','let','async','await','return','0','1','</>','fn()','if','.map','[ ]','===','npm','git','SQL','api','null','true','&&','//','div','node','res','req','JSON'];
   let cols = [], W = 0, H = 0; const step = 22;
   const resize = () => {
     const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1;
     W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
     const n = Math.max(8, Math.floor(W / 46));
     cols = Array.from({ length: n }, (_, i) => ({ x: (i + .5) * W / n, y: Math.random() * H, v: .25 + Math.random() * .6, a: .25 + Math.random() * .75, list: Array.from({ length: 30 }, () => words[Math.random() * words.length | 0]) }));
+  };
+  // fogos de artifício (só no tema de ano novo)
+  const parts = []; let prox = 40;
+  const CORES = ['233,185,73', '245,210,122', '185,166,255', '245,245,242', '124,224,163'];
+  const fogos = () => {
+    if (--prox <= 0) {
+      prox = 70 + Math.random() * 90;
+      const x = W * (.15 + Math.random() * .7), y = H * (.12 + Math.random() * .35), cor = CORES[Math.random() * CORES.length | 0], n = 46;
+      for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, v = 1.2 + Math.random() * 1.8; parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, vida: 1, cor }); }
+    }
+    for (let i = parts.length - 1; i >= 0; i--) {
+      const q = parts[i]; q.x += q.vx; q.y += q.vy; q.vx *= .985; q.vy = q.vy * .985 + .03; q.vida -= .012;
+      if (q.vida <= 0) { parts.splice(i, 1); continue; }
+      ctx.fillStyle = `rgba(${q.cor},${q.vida * .85})`; ctx.beginPath(); ctx.arc(q.x, q.y, 1.6, 0, 6.283); ctx.fill();
+    }
   };
   const draw = () => {
     ctx.clearRect(0, 0, W, H);
@@ -146,11 +162,12 @@ if (cv) {
       for (let j = 0; j < c.list.length; j++) {
         const y = c.y - j * step;
         if (y < -step || y > H + step) continue;
-        ctx.fillStyle = natal ? `rgba(236,242,246,${(j === 0 ? .7 : .32) * c.a * (1 - j / c.list.length)})` : (j === 0 ? `rgba(232,234,237,${.55 * c.a})` : `rgba(124,224,163,${.22 * c.a * (1 - j / c.list.length)})`);
+        ctx.fillStyle = anoNovo ? `rgba(240,206,120,${(j === 0 ? .75 : .3) * c.a * (1 - j / c.list.length)})` : natal ? `rgba(236,242,246,${(j === 0 ? .7 : .32) * c.a * (1 - j / c.list.length)})` : (j === 0 ? `rgba(232,234,237,${.55 * c.a})` : `rgba(124,224,163,${.22 * c.a * (1 - j / c.list.length)})`);
         ctx.fillText(c.list[j], c.x, y);
       }
-      if (!reduce) { c.y += natal ? c.v * .55 : c.v; if (c.y - c.list.length * step > H) { c.y = -step; c.list.unshift(c.list.pop()); } }
+      if (!reduce) { c.y += (natal || anoNovo) ? c.v * .55 : c.v; if (c.y - c.list.length * step > H) { c.y = -step; c.list.unshift(c.list.pop()); } }
     }
+    if (anoNovo && !reduce) fogos();
     if (!reduce) requestAnimationFrame(draw);
   };
   const rainObs = new ResizeObserver(() => { resize(); if (reduce) draw(); });

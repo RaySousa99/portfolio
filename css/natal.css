@@ -1,7 +1,7 @@
 /* ===== Tema de Natal (ativo com <html data-tema="natal">) ===== */
-.so-natal{display:none}
-[data-tema="natal"] .so-natal{display:revert}
-[data-tema="natal"] .nao-natal{display:none}
+.so-natal,.so-ano-novo,.so-tema{display:none}
+[data-tema="natal"] .so-natal,[data-tema="ano-novo"] .so-ano-novo,[data-tema] .so-tema{display:revert}
+[data-tema] .nao-tema{display:none}
 [data-tema="natal"]{--natal-red:#E5484D;--natal-gold:#F2C14E}
 
 /* faixa de aviso */

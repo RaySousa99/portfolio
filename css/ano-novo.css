@@ -1,0 +1,50 @@
+/* ===== Tema de Ano Novo (ativo com <html data-tema="ano-novo">) ===== */
+[data-tema="ano-novo"]{--ano-ouro:#E9B949;--ano-champ:#F5D27A;--ano-violeta:#B9A6FF}
+
+/* faixa de aviso */
+.ano-bar{background:linear-gradient(90deg,#1E1A10,#17132A);border-bottom:1px solid #3A3220;font-size:14px;color:#EDE6D2}
+.ano-bar .wrap{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding-block:9px;text-align:center}
+.ano-bar a{color:var(--ano-champ);font-weight:600;text-decoration:none}
+.ano-bar a:hover{text-decoration:underline}
+@media (max-width:600px){.ano-bar .wrap{flex-wrap:nowrap;gap:8px;padding-block:8px;font-size:13px}}
+
+/* fio de brilhos no menu (mesmo cordão do Natal, outro visual) */
+[data-tema="ano-novo"] .luzes::before{background:linear-gradient(90deg,transparent,#6B5A2E 10%,#6B5A2E 90%,transparent);height:1px;top:6px}
+[data-tema="ano-novo"] .luzes i{width:6px;height:6px;top:3px;border-radius:50%;animation-duration:1.6s}
+[data-tema="ano-novo"] .luzes i::before{display:none}
+[data-tema="ano-novo"] .luzes i:nth-child(4n+1){--c:#E9B949}
+[data-tema="ano-novo"] .luzes i:nth-child(4n+2){--c:#F5F5F2}
+[data-tema="ano-novo"] .luzes i:nth-child(4n+3){--c:#F5D27A}
+[data-tema="ano-novo"] .luzes i:nth-child(4n+4){--c:#B9A6FF}
+
+/* taças no logo; garrafa e taças embaixo da foto */
+.tacas{display:inline-block;width:25px;height:26px;margin-right:6px;vertical-align:-6px;filter:drop-shadow(0 0 6px rgba(233,185,73,.35))}
+.tacas-foto{position:absolute;left:50%;bottom:-14%;width:50%;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
+
+/* terminal */
+[data-tema="ano-novo"] .term{box-shadow:0 0 0 1px #3A3220,0 20px 60px -20px rgba(233,185,73,.3)}
+[data-tema="ano-novo"] .term .g{color:var(--ano-champ)}
+
+/* Sobre: anel dourado com brilhos */
+[data-tema="ano-novo"] .avatar{border-color:var(--ano-ouro)}
+[data-tema="ano-novo"] .guirlanda{border:3px dotted var(--ano-champ);box-shadow:0 0 18px -2px rgba(233,185,73,.45);
+ background:
+  radial-gradient(circle at 50% 2.5%,#F5F5F2 0 3px,transparent 4px),
+  radial-gradient(circle at 93% 30%,#B9A6FF 0 3px,transparent 4px),
+  radial-gradient(circle at 85% 82%,#E9B949 0 3px,transparent 4px),
+  radial-gradient(circle at 15% 82%,#F5F5F2 0 3px,transparent 4px),
+  radial-gradient(circle at 7% 30%,#B9A6FF 0 3px,transparent 4px)}
+
+/* Serviços: destaque dourado, estrelas penduradas */
+[data-tema="ano-novo"] .plano{overflow:visible}
+[data-tema="ano-novo"] .plano.dest{border-color:var(--ano-ouro);box-shadow:0 0 0 1px var(--ano-ouro) inset,0 18px 50px -24px rgba(233,185,73,.55);background:linear-gradient(180deg,rgba(233,185,73,.10),transparent 120px),var(--card)}
+.estrela-dest{position:absolute;top:-20px;left:12px;width:62px;height:33px;transform:rotate(-6deg);filter:drop-shadow(0 3px 3px rgba(0,0,0,.4))}
+[data-tema="ano-novo"] .plano.dest .selo{background:var(--ano-champ);color:#1A1205;left:auto;right:18px}
+[data-tema="ano-novo"] .plano:not(.dest)::after{content:"";position:absolute;top:-1px;right:26px;width:1px;height:20px;background:#6B5A2E}
+[data-tema="ano-novo"] .plano:not(.dest)::before{content:"";position:absolute;top:18px;right:18px;width:18px;height:18px;background:var(--orn,#E9B949);
+ clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+[data-tema="ano-novo"] .plano:nth-child(3)::before{--orn:#B9A6FF}
+[data-tema="ano-novo"] .oferta{border-color:var(--ano-ouro);background:linear-gradient(135deg,rgba(233,185,73,.08),rgba(185,166,255,.06))}
+[data-tema="ano-novo"] .oferta b{color:var(--ano-champ)}
+.fogos{width:34px;height:21px;margin-left:12px;vertical-align:middle}
+@media (max-width:860px){[data-tema="ano-novo"] .avatar-wrap{margin-bottom:34px}}

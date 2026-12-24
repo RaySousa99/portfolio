@@ -2,8 +2,8 @@
 // Para testar fora da data: ?tema=natal (vale até fechar a aba) e ?tema=normal desliga.
 (() => {
   const TEMAS = [
-    { nome: 'natal', inicio: [1, 12], fim: [26, 12] }  // Natal: 1º a 26 de dezembro
-    // { nome: 'ano-novo', inicio: [27, 12], fim: [6, 1] }  // próximo tema (ainda não criado)
+    { nome: 'natal', inicio: [1, 12], fim: [26, 12] },    // Natal: 1º a 26 de dezembro
+    { nome: 'ano-novo', inicio: [27, 12], fim: [6, 1] }   // Ano Novo: 27 de dezembro a 6 de janeiro
   ];
   const hoje = new Date(), dia = hoje.getDate(), mes = hoje.getMonth() + 1;
   const n = (d, m) => m * 100 + d, agora = n(dia, mes);

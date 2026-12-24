@@ -1,0 +1,16 @@
+/* Promoção de fim de ano: aparece só com um tema de época ligado (data-tema) */
+.so-promo{display:none}
+[data-tema] .so-promo{display:inline-flex}
+[data-tema] .promo-nota{display:flex}
+[data-tema] .preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+[data-tema] .preco small{flex-basis:100%}
+[data-tema] .p-de{font-size:.55em;font-weight:500;color:var(--muted,#8b93a1);text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:#E5484D}
+.p-por{align-items:baseline}
+.p-tag{align-self:center;align-items:center;gap:5px;padding:3px 9px 3px 6px;border-radius:999px;font:600 13px/1 "JetBrains Mono",monospace;
+ background:rgba(229,72,77,.14);color:#FF8A8E;border:1px solid rgba(229,72,77,.45)}
+[data-tema="ano-novo"] .p-tag{background:rgba(233,185,73,.14);color:#F5D27A;border-color:rgba(233,185,73,.45)}
+.p-tag .presente-ico{width:17px;height:17px}
+[data-tema] .preco .sob{flex-basis:100%;margin:0}
+.promo-nota{gap:10px;align-items:flex-start;padding:12px 14px;border-radius:10px;border:1px dashed rgba(229,72,77,.5);background:rgba(229,72,77,.06);color:var(--text,#e6e8ec);max-width:760px}
+[data-tema="ano-novo"] .promo-nota{border-color:rgba(233,185,73,.5);background:rgba(233,185,73,.06)}
+.promo-nota .presente-ico{flex:none;width:22px;height:22px;margin-top:1px}
