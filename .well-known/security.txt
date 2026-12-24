@@ -1,0 +1,6 @@
+# Política de contato para relatar falhas de segurança em raysousa.com.br
+Contact: mailto:contato@raysousa.com.br
+Contact: https://wa.me/5519999993744
+Expires: 2027-12-24T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://raysousa.com.br/.well-known/security.txt

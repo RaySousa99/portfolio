@@ -69,21 +69,19 @@ SetEnvIf Request_URI "^/\.well-known/mcp" CARTAO_MCP
 
 <IfModule mod_headers.c>
   # Cabeçalhos de segurança
-  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
   Header always set X-Frame-Options "DENY"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()"
   Header always set Cross-Origin-Opener-Policy "same-origin"
   Header always set Cross-Origin-Resource-Policy "same-origin"
   Header always unset X-Powered-By
   Header unset X-Powered-By
 
-  # Cookie protegido: qualquer cookie que o servidor criar sai com Secure, HttpOnly e SameSite=Strict
-  Header always edit Set-Cookie "(?i)^((?:(?!;\s*secure).)+)$" "$1; Secure"
-  Header always edit Set-Cookie "(?i)^((?:(?!;\s*httponly).)+)$" "$1; HttpOnly"
-  Header always edit Set-Cookie "(?i)^((?:(?!;\s*samesite=).)+)$" "$1; SameSite=Strict"
+  # Cookies: o site não cria cookies. (O LiteSpeed da Hostinger não entende "Header edit" e mandava a regra como texto,
+  # por isso ela saiu. Se um dia houver cookie, configure Secure/HttpOnly/SameSite direto no código que cria o cookie.)
 
   # Server Card e servidor MCP podem ser lidos por clientes de outros sites (CORS)
   Header always unset Cross-Origin-Resource-Policy env=AGENTE_API
@@ -91,7 +89,7 @@ SetEnvIf Request_URI "^/\.well-known/mcp" CARTAO_MCP
   Header set Cache-Control "public, max-age=3600" env=CARTAO_MCP
 
   # Página inicial anuncia o llms.txt e a versão em Markdown (RFC 8288)
-  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=PAGINA_INICIAL
+  Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"' env=PAGINA_INICIAL
   Header always append Vary Accept env=PAGINA_INICIAL
 
   # Cache: imagens e fontes por 30 dias; HTML sempre conferido
