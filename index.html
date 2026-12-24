@@ -34,6 +34,8 @@
 <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/natal.css">
+<script src="js/tema.js"></script>
 <!-- json-ld:inicio (gerado por scripts/agentes.mjs) -->
 <script type="application/ld+json">
 {
@@ -337,9 +339,10 @@
 <body>
 <div class="grid-bg" aria-hidden="true"></div>
 
+<div class="natal-bar so-natal" role="note"><div class="wrap"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1l2 3H9l3 4h-1.5l3.5 5H3l3.5-5H5l3-4H7z" fill="#7CE0A3"/><rect x="7" y="13" width="2" height="3" fill="#8A6A4A"/><circle cx="8" cy="1.2" r="1.2" fill="#F2C14E"/></svg><span class="nb-longo">Feliz Natal e boas festas! Que 2027 comece com o seu projeto no ar.</span><span class="nb-curto">Feliz Natal e boas festas!</span><a href="#servicos">Planejar meu projeto</a></div></div>
 <header id="top">
  <div class="wrap nav">
-  <a class="logo" href="#inicio" aria-label="Ray Sousa, ir para o início"><span class="br br-l">&lt;</span>ray<b>.</b>sousa<span class="sl">/</span><span class="br br-r">&gt;</span></a>
+  <a class="logo" href="#inicio" aria-label="Ray Sousa, ir para o início"><svg class="gorro so-natal" viewBox="0 0 32 26" aria-hidden="true"><path d="M4 19C5 10 11 3 19 3c5 0 9 4 9 10-2-3-5-5-8-4-3 1-2 5 1 10z" fill="#D9363E"/><path d="M19 3c5 0 9 4 9 10-1-2-3-3.5-5-4-1-3-2-5-4-6z" fill="#A82A31"/><rect x="1" y="17" width="24" height="6.5" rx="3.25" fill="#F5F5F2"/><rect x="1" y="20" width="24" height="3.5" rx="1.75" fill="#DADAD4"/><circle cx="28" cy="14.5" r="3.6" fill="#F5F5F2"/><circle cx="27" cy="13.6" r="1.4" fill="#FFFFFF"/></svg><span class="br br-l">&lt;</span>ray<b>.</b>sousa<span class="sl">/</span><span class="br br-r">&gt;</span></a>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="links">
    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
   </button>
@@ -352,6 +355,7 @@
    <a href="#contato">Contato</a>
   </nav>
  </div>
+ <div class="luzes so-natal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </header>
 
 <main>
@@ -371,14 +375,15 @@
   </div>
   <div class="term">
    <div class="term-top"><i></i><i></i><i></i><span>ray.js</span></div>
-<pre><span class="c">// quem sou eu</span>
+<pre><span class="c">// quem sou eu<span class="so-natal"> (edição de natal)</span></span>
 <span class="k">const</span> ray = {
   cargo: <span class="s">"Dev Full Stack"</span>,
   local: <span class="s">"Brasil"</span>,
   front: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>],
   back: [<span class="s">"Node.js"</span>, <span class="s">"Django"</span>],
   bancoDeDados: <span class="s">"PostgreSQL"</span>,
-  disponivel: <span class="b">true</span>
+  disponivel: <span class="b">true</span><span class="so-natal">,
+  natal: <span class="r">"ho ho ho"</span></span>
 };</pre>
   </div>
  </div>
@@ -413,7 +418,7 @@
 
 <section id="servicos">
  <div class="wrap">
-  <div class="head reveal"><p class="eyebrow">// serviços e preços</p><h2>Quanto custa um projeto?</h2></div>
+  <div class="head reveal"><p class="eyebrow">// serviços e preços</p><h2>Quanto custa um projeto?<svg class="azevinho so-natal" viewBox="0 0 40 24" aria-hidden="true"><path d="M18 14C14 6 6 4 2 7c3 1 3 4 1 6 4-1 6 1 6 4 3-3 6-3 9-3z" fill="#2F8F5B"/><path d="M22 14c4-8 12-10 16-7-3 1-3 4-1 6-4-1-6 1-6 4-3-3-6-3-9-3z" fill="#3DAA6D"/><circle cx="17" cy="16" r="3" fill="#D9363E"/><circle cx="23" cy="16" r="3" fill="#E5484D"/><circle cx="20" cy="12" r="3" fill="#C42F37"/></svg></h2></div>
   <div class="planos">
    <article class="plano reveal">
     <h3>Landing page</h3>
@@ -423,7 +428,7 @@
     <ul class="feats"><li>Página única, rápida e responsiva</li><li>Botão de WhatsApp e formulário de contato</li><li>Otimizada para o Google</li></ul>
        <a class="btn pl-btn" href="https://wa.me/5519999993744?text=Ol%C3%A1%2C%20Ray%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
    </article>
-   <article class="plano dest reveal"><span class="selo">ideal para pequenos negócios</span>
+   <article class="plano dest reveal"><svg class="laco so-natal" viewBox="0 0 60 30" aria-hidden="true"><path d="M30 15C22 3 8 2 6 9s10 9 24 6z" fill="#D9363E"/><path d="M30 15C38 3 52 2 54 9s-10 9-24 6z" fill="#D9363E"/><path d="M30 15c-6 3-9 9-11 14l6-1 5-12z" fill="#A82A31"/><path d="M30 15c6 3 9 9 11 14l-6-1-5-12z" fill="#A82A31"/><circle cx="30" cy="15" r="4.5" fill="#F2C14E"/></svg><span class="selo">ideal para pequenos negócios</span>
     <h3>Site institucional</h3>
     <p class="pl-desc">O site completo do seu negócio: cardápio ou catálogo, serviços, sobre e contato.</p>
     <p class="preco"><small>a partir de</small> R$ 1.500</p>
@@ -461,9 +466,9 @@
 
 <section id="sobre">
  <div class="wrap about">
-  <img class="avatar reveal" src="img/ray.webp" alt="Foto de Ray Sousa" loading="lazy" width="240" height="240">
+  <div class="avatar-wrap reveal"><img class="avatar" src="img/ray.webp" alt="Foto de Ray Sousa" loading="lazy" width="240" height="240"><span class="guirlanda so-natal" aria-hidden="true"></span><svg class="gorro-foto so-natal" viewBox="0 0 32 26" aria-hidden="true"><path d="M4 19C5 10 11 3 19 3c5 0 9 4 9 10-2-3-5-5-8-4-3 1-2 5 1 10z" fill="#D9363E"/><path d="M19 3c5 0 9 4 9 10-1-2-3-3.5-5-4-1-3-2-5-4-6z" fill="#A82A31"/><rect x="1" y="17" width="24" height="6.5" rx="3.25" fill="#F5F5F2"/><rect x="1" y="20" width="24" height="3.5" rx="1.75" fill="#DADAD4"/><circle cx="28" cy="14.5" r="3.6" fill="#F5F5F2"/><circle cx="27" cy="13.6" r="1.4" fill="#FFFFFF"/></svg></div>
   <div class="about-body">
-   <div class="head reveal"><p class="eyebrow">// sobre</p><h2>Quem sou eu</h2></div>
+   <div class="head reveal"><p class="eyebrow">// sobre</p><h2>Quem sou eu<svg class="azevinho so-natal" viewBox="0 0 40 24" aria-hidden="true"><path d="M18 14C14 6 6 4 2 7c3 1 3 4 1 6 4-1 6 1 6 4 3-3 6-3 9-3z" fill="#2F8F5B"/><path d="M22 14c4-8 12-10 16-7-3 1-3 4-1 6-4-1-6 1-6 4-3-3-6-3-9-3z" fill="#3DAA6D"/><circle cx="17" cy="16" r="3" fill="#D9363E"/><circle cx="23" cy="16" r="3" fill="#E5484D"/><circle cx="20" cy="12" r="3" fill="#C42F37"/></svg></h2></div>
    <div class="about-txt reveal">
     <p>Sou José Rai Sousa Leite, o Ray, desenvolvedor independente no Brasil. Aprendi construindo projetos de verdade: tirar uma ideia do papel, fazer funcionar e colocar no ar para pessoas usarem.</p>
     <p class="t-mute">Estudo por conta própria, com cursos, documentação e ferramentas de IA, sempre colocando em prática. Gosto de resolver problemas reais de pequenos negócios e de criar jogos. Hoje atendo pequenos negócios e empresas com sites, sistemas e apps sob medida, e sigo aprofundando em back-end.</p>
@@ -522,7 +527,7 @@
 </div>
 
 <footer>
- <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono">feito com código, café e paciência</span></span><nav class="foot-links" aria-label="Rodapé"><a href="projetos.html">Projetos</a><a href="servicos.html">Serviços</a><a href="/about" rel="author">Sobre</a><a href="/contact">Contato</a><a href="https://www.linkedin.com/in/raysousaleite/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/raysousa.tech/" target="_blank" rel="noopener">Instagram</a><a href="/terms" rel="terms-of-service privacy-policy">Termos e privacidade</a></nav></div>
+ <div class="wrap foot"><span>© 2026 Ray Sousa · <span class="mono nao-natal">feito com código, café e paciência</span><span class="mono so-natal">feito com código, café e panetone</span></span><nav class="foot-links" aria-label="Rodapé"><a href="projetos.html">Projetos</a><a href="servicos.html">Serviços</a><a href="/about" rel="author">Sobre</a><a href="/contact">Contato</a><a href="https://www.linkedin.com/in/raysousaleite/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/raysousa.tech/" target="_blank" rel="noopener">Instagram</a><a href="/terms" rel="terms-of-service privacy-policy">Termos e privacidade</a></nav></div>
 </footer>
 
 <script src="js/projetos.js"></script>

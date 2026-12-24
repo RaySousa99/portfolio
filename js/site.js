@@ -130,7 +130,8 @@ navLinks.addEventListener('click', e => { if (e.target.tagName === 'A') { navLin
 const cv = $('rain');
 if (cv) {
   const ctx = cv.getContext('2d');
-  const words = ['const','=>','{ }','let','async','await','return','0','1','</>','fn()','if','.map','[ ]','===','npm','git','SQL','api','null','true','&&','//','div','node','res','req','JSON'];
+  const natal = document.documentElement.dataset.tema === 'natal';
+  const words = natal ? ['*','·','+','❄','·','*','✦','·','{ }','</>','·','*'] : ['const','=>','{ }','let','async','await','return','0','1','</>','fn()','if','.map','[ ]','===','npm','git','SQL','api','null','true','&&','//','div','node','res','req','JSON'];
   let cols = [], W = 0, H = 0; const step = 22;
   const resize = () => {
     const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1;
@@ -145,10 +146,10 @@ if (cv) {
       for (let j = 0; j < c.list.length; j++) {
         const y = c.y - j * step;
         if (y < -step || y > H + step) continue;
-        ctx.fillStyle = j === 0 ? `rgba(232,234,237,${.55 * c.a})` : `rgba(124,224,163,${.22 * c.a * (1 - j / c.list.length)})`;
+        ctx.fillStyle = natal ? `rgba(236,242,246,${(j === 0 ? .7 : .32) * c.a * (1 - j / c.list.length)})` : (j === 0 ? `rgba(232,234,237,${.55 * c.a})` : `rgba(124,224,163,${.22 * c.a * (1 - j / c.list.length)})`);
         ctx.fillText(c.list[j], c.x, y);
       }
-      if (!reduce) { c.y += c.v; if (c.y - c.list.length * step > H) { c.y = -step; c.list.unshift(c.list.pop()); } }
+      if (!reduce) { c.y += natal ? c.v * .55 : c.v; if (c.y - c.list.length * step > H) { c.y = -step; c.list.unshift(c.list.pop()); } }
     }
     if (!reduce) requestAnimationFrame(draw);
   };
