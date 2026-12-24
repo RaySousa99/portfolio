@@ -69,6 +69,25 @@ window.PROJETOS = [
     destaque: true
   },
   {
+    id: 'formiart',
+    titulo: 'Formi Art',
+    resumo: 'Landing page para uma empresa de instalações especiais em São Paulo (rodapés, roda-teto, ripados, piso vinílico, laminados e boiseries): visual claro com o laranja da marca, logo animada em SVG, serviços em grade, comparador de antes e depois, galeria com filtros e orçamento direto pelo WhatsApp.',
+    recursos: [
+      'Logo animada em SVG (selo e horizontal) e ícones para aba, iPhone e Android',
+      'Comparador de antes e depois que funciona com mouse, dedo e teclado',
+      'Galeria com filtros e perguntas frequentes prontas para um painel de controle',
+      'Orçamento com escolha de serviços e mensagem pronta no WhatsApp'
+    ],
+    status: 'prototipo',
+    categorias: ['web'],
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'WhatsApp', 'Responsivo'],
+    imagens: ['img/formiart.webp', 'img/formiart-secoes.webp', 'img/formiart-mobile.webp', 'img/formiart-logo.webp'],
+    alt: 'Landing page da Formi Art no computador e no celular, em tons claros com laranja',
+    site: 'https://raysousa99.github.io/formiart/',
+    github: 'https://github.com/RaySousa99/formiart',
+    destaque: true
+  },
+  {
     id: 'gestao-seguranca',
     titulo: 'Gestão de Segurança',
     resumo: 'Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).',

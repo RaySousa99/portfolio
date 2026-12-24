@@ -81,6 +81,25 @@
       "codigo": "https://github.com/RaySousa99/jd-instalacoes"
     },
     {
+      "nome": "Formi Art",
+      "resumo": "Landing page para uma empresa de instalações especiais em São Paulo (rodapés, roda-teto, ripados, piso vinílico, laminados e boiseries): visual claro com o laranja da marca, logo animada em SVG, serviços em grade, comparador de antes e depois, galeria com filtros e orçamento direto pelo WhatsApp.",
+      "status": "Protótipo",
+      "categorias": [
+        "web"
+      ],
+      "tecnologias": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "SVG",
+        "WhatsApp",
+        "Responsivo"
+      ],
+      "pagina": "https://raysousa.com.br/projetos/formiart.html",
+      "site": "https://raysousa99.github.io/formiart/",
+      "codigo": "https://github.com/RaySousa99/formiart"
+    },
+    {
       "nome": "Gestão de Segurança",
       "resumo": "Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).",
       "status": "No ar",

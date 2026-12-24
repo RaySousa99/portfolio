@@ -48,6 +48,20 @@ Tecnologias: HTML5, CSS3, JavaScript, WhatsApp, Responsivo
 - Site: https://raysousa99.github.io/jd-instalacoes/
 - Código: https://github.com/RaySousa99/jd-instalacoes
 
+### Formi Art — Protótipo
+
+Landing page para uma empresa de instalações especiais em São Paulo (rodapés, roda-teto, ripados, piso vinílico, laminados e boiseries): visual claro com o laranja da marca, logo animada em SVG, serviços em grade, comparador de antes e depois, galeria com filtros e orçamento direto pelo WhatsApp.
+
+- Logo animada em SVG (selo e horizontal) e ícones para aba, iPhone e Android
+- Comparador de antes e depois que funciona com mouse, dedo e teclado
+- Galeria com filtros e perguntas frequentes prontas para um painel de controle
+- Orçamento com escolha de serviços e mensagem pronta no WhatsApp
+
+Tecnologias: HTML5, CSS3, JavaScript, SVG, WhatsApp, Responsivo
+
+- Site: https://raysousa99.github.io/formiart/
+- Código: https://github.com/RaySousa99/formiart
+
 ### Gestão de Segurança — No ar
 
 Sistema para empresas de segurança privada: funcionários, postos, escalas, jornadas, férias e documentos. Funciona offline, roda no Android e no Windows e atende várias empresas com dados isolados (RLS).
