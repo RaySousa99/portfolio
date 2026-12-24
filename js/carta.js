@@ -18,8 +18,9 @@
   fundo.className = 'carta-fundo';
   fundo.innerHTML =
     '<div class="env" role="button" tabindex="0" aria-label="Abrir a carta">' +
-      '<div class="env-costas"></div><div class="env-papel"></div><div class="env-frente"></div>' +
-      '<div class="env-aba"></div><div class="env-selo">R</div>' +
+      '<div class="env-costas"></div><div class="env-papel"></div>' +
+      '<svg class="env-frente" viewBox="0 0 300 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L150 104L300 0V184Q300 190 294 190H6Q0 190 0 184Z"/><path class="dobra" d="M2 188L150 92L298 188"/></svg>' +
+      '<svg class="env-aba" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H300L150 110Z"/></svg><div class="env-selo">R</div>' +
     '</div>' +
     '<div class="bilhete" role="dialog" aria-modal="true" aria-labelledby="carta-titulo">' +
       '<button class="bilhete-x" type="button" aria-label="Fechar">×</button>' +
@@ -44,7 +45,7 @@
   const abrir = () => {
     if (aberto) return; aberto = true;
     fundo.classList.add('abre');
-    setTimeout(() => { fundo.classList.add('mostra'); fundo.querySelector('.pri').focus({ preventScroll: true }); }, reduz ? 0 : 1100);
+    setTimeout(() => { fundo.classList.add('mostra'); fundo.querySelector('.pri').focus({ preventScroll: true }); }, reduz ? 0 : 2900);
   };
 
   const env = fundo.querySelector('.env');
@@ -61,7 +62,7 @@
     document.documentElement.classList.add('carta-aberta');
     if (reduz) { abrir(); return; }
     requestAnimationFrame(() => fundo.classList.add('entra'));
-    setTimeout(abrir, 1500);
+    setTimeout(abrir, 1900);
   };
   setTimeout(iniciar, 700);
 })();
