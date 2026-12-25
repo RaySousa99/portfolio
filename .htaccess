@@ -28,7 +28,11 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
-# 1) Força HTTPS
+# 1) Endereço único: www.raysousa.com.br vai para raysousa.com.br (evita conteúdo duplicado no Google)
+RewriteCond %{HTTP_HOST} ^www\.raysousa\.com\.br$ [NC]
+RewriteRule ^ https://raysousa.com.br%{REQUEST_URI} [L,R=301]
+
+# Força HTTPS
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
