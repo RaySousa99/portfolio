@@ -18,7 +18,8 @@
 [data-tema="ano-novo"] .luzes i:nth-child(4n+4){--c:#B9A6FF}
 
 /* taças no logo; garrafa e taças embaixo da foto */
-.tacas{display:inline-block;width:25px;height:26px;margin-right:6px;vertical-align:-6px;filter:drop-shadow(0 0 6px rgba(233,185,73,.35))}
+[data-tema="ano-novo"] .tacas{display:inline-block}
+.tacas{width:25px;height:26px;margin-right:6px;vertical-align:-6px;filter:drop-shadow(0 0 6px rgba(233,185,73,.35))}
 .tacas-foto{position:absolute;left:50%;bottom:-14%;width:50%;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
 
 /* terminal */
